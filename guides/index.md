@@ -49,12 +49,12 @@ That calculation changes for pre-owned bags. If resale value matters to you, cho
 
 <div class="checklist" markdown="1">
 
-- [ ] I have measured what I need to carry.
-- [ ] I have checked the strap drop and empty weight.
-- [ ] I have looked closely at stitching, edges and hardware.
-- [ ] I know which leather type I am buying and how it ages.
-- [ ] I have compared the price with one or two similar bags.
-- [ ] I have read the seller's return policy before paying.
+- ✅ I have measured what I need to carry.
+- ✅ I have checked the strap drop and empty weight.
+- ✅ I have looked closely at stitching, edges and hardware.
+- ✅ I know which leather type I am buying and how it ages.
+- ✅ I have compared the price with one or two similar bags.
+- ✅ I have read the seller's return policy before paying.
 
 </div>
 

@@ -71,11 +71,11 @@ Use a repairer who works with leather goods and can explain what they will do. A
 
 <div class="checklist" markdown="1">
 
-- [ ] The bag is stuffed lightly and stored upright in its dust bag.
-- [ ] It is away from direct sun, heat and damp walls.
-- [ ] I rotate it with at least one other bag.
-- [ ] I wipe hardware and leather after heavy use.
-- [ ] I have a repair contact for loose stitches and zips.
-- [ ] I know which leather type it is and which products are safe.
+- ✅ The bag is stuffed lightly and stored upright in its dust bag.
+- ✅ It is away from direct sun, heat and damp walls.
+- ✅ I rotate it with at least one other bag.
+- ✅ I wipe hardware and leather after heavy use.
+- ✅ I have a repair contact for loose stitches and zips.
+- ✅ I know which leather type it is and which products are safe.
 
 </div>
