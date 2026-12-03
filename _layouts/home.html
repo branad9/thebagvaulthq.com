@@ -1,0 +1,93 @@
+---
+layout: default
+---
+
+<!-- Home masthead -->
+<header class="masthead masthead-home">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-9 col-md-11 mx-auto">
+        <div class="site-heading">
+          <span class="eyebrow">Independent handbag guides</span>
+          <h1>{{ site.short_title | default: site.title }}</h1>
+          <span class="subheading">{{ site.slogan }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-10 col-md-11 mx-auto">
+
+      {{ content }}
+
+      <!-- Start here -->
+      <section class="start-here" aria-labelledby="start-here-title">
+        <h2 class="section-heading" id="start-here-title">Start with the basics</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <a class="topic-card" href="{{ '/guides/' | relative_url }}">
+              <span class="topic-card__kicker">01</span>
+              <h3>Handbag Guides</h3>
+              <p>How to judge leather, construction and size before you spend.</p>
+            </a>
+          </div>
+          <div class="col-md-4">
+            <a class="topic-card" href="{{ '/pre-owned/' | relative_url }}">
+              <span class="topic-card__kicker">02</span>
+              <h3>Pre-Owned &amp; Resale</h3>
+              <p>What to inspect, what to ask and how resale value really works.</p>
+            </a>
+          </div>
+          <div class="col-md-4">
+            <a class="topic-card" href="{{ '/care/' | relative_url }}">
+              <span class="topic-card__kicker">03</span>
+              <h3>Care &amp; Maintenance</h3>
+              <p>Storage, cleaning and repair habits that add years to a bag.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest posts -->
+      {% if site.posts.size > 0 %}
+      <section class="latest-posts" aria-labelledby="latest-title">
+        <h2 class="section-heading" id="latest-title">Latest guides</h2>
+        {% for post in site.posts limit: 5 %}
+        <article class="post-preview">
+          <a href="{{ post.url | relative_url }}">
+            <h2 class="post-title">{{ post.title }}</h2>
+            {% if post.subtitle %}
+            <h3 class="post-subtitle">{{ post.subtitle }}</h3>
+            {% else %}
+            <h3 class="post-subtitle">{{ post.excerpt | strip_html | truncatewords: 18 }}</h3>
+            {% endif %}
+          </a>
+          <p class="post-meta">By {{ post.author | default: site.author.name }} on {{ post.date | date: '%B %-d, %Y' }}</p>
+        </article>
+        <hr>
+        {% endfor %}
+        <div class="clearfix">
+          <a class="btn btn-primary float-right" href="{{ '/blog/' | relative_url }}">Read all guides &rarr;</a>
+        </div>
+      </section>
+      {% else %}
+      <section class="latest-posts empty-state" aria-labelledby="latest-title">
+        <h2 class="section-heading" id="latest-title">Latest guides</h2>
+        <p>The first in-depth guides are being researched and written. Until then, the three sections above are the best place to start.</p>
+      </section>
+      {% endif %}
+
+      <!-- About teaser -->
+      <section class="about-teaser">
+        <h2 class="section-heading">Who writes this</h2>
+        <p>{{ site.author.bio }}</p>
+        <p><a href="{{ '/about/' | relative_url }}">Read more about The Bag Vault &rarr;</a></p>
+      </section>
+
+    </div>
+  </div>
+</div>

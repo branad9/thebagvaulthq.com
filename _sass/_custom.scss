@@ -1,0 +1,474 @@
+// ---------------------------------------------------------------------------
+// The Bag Vault — brand layer on top of Clean Blog Jekyll
+// ---------------------------------------------------------------------------
+
+$bv-ink: #241b13;
+$bv-ink-soft: #4a3b2d;
+$bv-paper: #fbf7f0;
+$bv-paper-deep: #f2eadf;
+$bv-accent: #8a6a45;
+$bv-accent-dark: #6f5233;
+$bv-line: #e2d6c6;
+
+body {
+    background-color: $bv-paper;
+    color: $bv-ink;
+    font-family: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: $bv-ink;
+}
+
+p {
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+a {
+    color: $bv-accent-dark;
+
+    &:focus,
+    &:hover {
+        color: $bv-ink;
+    }
+}
+
+blockquote {
+    border-left: 3px solid $bv-accent;
+    padding-left: 20px;
+    color: $bv-ink-soft;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.35rem;
+}
+
+::selection {
+    background: $bv-accent;
+    color: #fff;
+}
+
+// --- Navigation -----------------------------------------------------------
+
+#mainNav {
+    border-bottom: 1px solid $bv-line;
+    background-color: rgba(251, 247, 240, 0.96);
+    font-family: "Karla", sans-serif;
+    backdrop-filter: blur(8px);
+
+    .navbar-brand {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        text-transform: none;
+        color: $bv-ink;
+    }
+
+    .navbar-toggler {
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        color: $bv-ink;
+    }
+
+    .navbar-nav > li.nav-item > a {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: $bv-ink-soft;
+    }
+
+    @media only screen and (min-width: 992px) {
+        background-color: rgba(251, 247, 240, 0.96);
+
+        .navbar-brand {
+            padding: 12px 0;
+            color: $bv-ink;
+
+            &:focus,
+            &:hover {
+                color: $bv-accent-dark;
+            }
+        }
+
+        .navbar-nav > li.nav-item > a {
+            padding: 12px 14px;
+            color: $bv-ink-soft;
+
+            &:focus,
+            &:hover {
+                color: $bv-accent-dark;
+            }
+        }
+
+        &.is-fixed {
+            background-color: rgba(251, 247, 240, 0.98);
+            border-bottom: 1px solid $bv-line;
+
+            .navbar-brand {
+                color: $bv-ink;
+            }
+
+            .navbar-nav > li.nav-item > a {
+                color: $bv-ink-soft;
+            }
+        }
+    }
+}
+
+// --- Masthead -------------------------------------------------------------
+
+header.masthead {
+    margin-bottom: 40px;
+    background-color: $bv-ink;
+    background-image:
+        radial-gradient(circle at 18% 15%, rgba(176, 141, 87, 0.35), transparent 45%),
+        radial-gradient(circle at 82% 80%, rgba(138, 106, 69, 0.4), transparent 50%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px 6px),
+        linear-gradient(135deg, #241b13 0%, #3d2e21 52%, #5b4530 100%);
+
+    .overlay {
+        background: linear-gradient(180deg, rgba(20, 14, 9, 0.15), rgba(20, 14, 9, 0.55));
+        opacity: 1;
+    }
+
+    .page-heading,
+    .post-heading,
+    .site-heading {
+        padding: 130px 0 100px;
+
+        @media only screen and (min-width: 768px) {
+            padding: 170px 0 130px;
+        }
+    }
+
+    .site-heading h1,
+    .page-heading h1 {
+        font-size: 46px;
+        font-weight: 700;
+
+        @media only screen and (min-width: 768px) {
+            font-size: 76px;
+        }
+    }
+
+    .subheading {
+        font-family: "Karla", sans-serif;
+        font-size: 15px;
+        font-weight: 400;
+        letter-spacing: 0.06em;
+        color: rgba(255, 255, 255, 0.86);
+    }
+
+    .post-heading h1 {
+        font-size: 38px;
+
+        @media only screen and (min-width: 768px) {
+            font-size: 56px;
+        }
+    }
+
+    .post-heading .subheading {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.9);
+
+        @media only screen and (min-width: 768px) {
+            font-size: 30px;
+        }
+    }
+
+    .post-heading .meta {
+        font-family: "Karla", sans-serif;
+        font-size: 12px;
+        font-style: normal;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.7);
+
+        a {
+            color: #fff;
+        }
+    }
+}
+
+.masthead-home {
+    .site-heading {
+        text-align: left;
+    }
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    font-family: "Karla", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.masthead-home .site-heading h1 {
+    font-size: 52px;
+    line-height: 1.02;
+
+    @media only screen and (min-width: 768px) {
+        font-size: 88px;
+    }
+}
+
+// --- Content blocks -------------------------------------------------------
+
+.section-heading {
+    font-size: 34px;
+    font-weight: 600;
+    margin: 54px 0 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid $bv-line;
+}
+
+.start-here .row {
+    row-gap: 20px;
+}
+
+.topic-card {
+    display: block;
+    height: 100%;
+    padding: 26px 24px 22px;
+    background: #fff;
+    border: 1px solid $bv-line;
+    border-radius: 4px;
+    color: $bv-ink;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover,
+    &:focus {
+        text-decoration: none;
+        color: $bv-ink;
+        border-color: $bv-accent;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(36, 27, 19, 0.07);
+    }
+
+    &__kicker {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        color: $bv-accent;
+        margin-bottom: 8px;
+    }
+
+    h3 {
+        font-size: 26px;
+        margin: 0 0 8px;
+    }
+
+    p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.6;
+        color: $bv-ink-soft;
+    }
+}
+
+.post-preview > a > .post-title {
+    font-size: 32px;
+    margin-top: 24px;
+}
+
+.post-preview > a > .post-subtitle {
+    font-family: "Karla", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: $bv-ink-soft;
+}
+
+.post-preview > .post-meta {
+    font-family: "Karla", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #8f7f6c;
+}
+
+.empty-state {
+    padding: 8px 0 10px;
+
+    p {
+        max-width: 620px;
+        color: $bv-ink-soft;
+    }
+}
+
+.about-teaser {
+    margin: 20px 0 20px;
+    padding: 30px 32px;
+    background: $bv-paper-deep;
+    border-left: 3px solid $bv-accent;
+
+    p {
+        max-width: 640px;
+    }
+}
+
+.post-body {
+    font-size: 18px;
+
+    h2 {
+        font-size: 32px;
+        margin-top: 44px;
+    }
+
+    h3 {
+        font-size: 25px;
+        margin-top: 32px;
+    }
+
+    ul,
+    ol {
+        margin: 20px 0;
+        padding-left: 24px;
+        line-height: 1.7;
+    }
+
+    li {
+        margin-bottom: 8px;
+    }
+
+    table {
+        width: 100%;
+        margin: 28px 0;
+        font-size: 15px;
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        padding: 10px 12px;
+        border-bottom: 1px solid $bv-line;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    th {
+        background: $bv-paper-deep;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+}
+
+.post-disclosure {
+    margin-top: 48px;
+    font-size: 13px;
+    color: #8f7f6c;
+}
+
+.topic-intro {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 24px;
+    font-style: italic;
+    line-height: 1.5;
+    color: $bv-ink-soft;
+    margin-bottom: 30px;
+}
+
+.checklist {
+    padding: 24px 28px;
+    background: #fff;
+    border: 1px solid $bv-line;
+    border-radius: 4px;
+}
+
+.btn-primary {
+    background-color: $bv-ink;
+    border-color: $bv-ink;
+    font-family: "Karla", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 14px 24px;
+    border-radius: 2px;
+
+    &:hover,
+    &:focus,
+    &:active {
+        background-color: $bv-accent-dark;
+        border-color: $bv-accent-dark;
+    }
+}
+
+// --- Footer ---------------------------------------------------------------
+
+footer.site-footer {
+    margin-top: 70px;
+    padding: 44px 0 50px;
+    background: #201811;
+    color: rgba(255, 255, 255, 0.6);
+
+    a {
+        color: rgba(255, 255, 255, 0.82);
+
+        &:hover,
+        &:focus {
+            color: #fff;
+        }
+    }
+
+    .footer-links {
+        margin-bottom: 22px;
+
+        a {
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+    }
+
+    .footer-note {
+        max-width: 620px;
+        margin: 0 auto 18px;
+        font-size: 13px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    .copyright {
+        color: rgba(255, 255, 255, 0.42);
+        font-size: 12px;
+    }
+}
+
+// --- Small screens --------------------------------------------------------
+
+@media (max-width: 767px) {
+    body {
+        font-size: 17px;
+    }
+
+    header.masthead .site-heading h1,
+    .masthead-home .site-heading h1 {
+        font-size: 44px;
+    }
+
+    .section-heading {
+        font-size: 28px;
+        margin-top: 40px;
+    }
+
+    .about-teaser {
+        padding: 24px 22px;
+    }
+}

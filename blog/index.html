@@ -1,9 +1,36 @@
 ---
-layout: blog
+layout: page
 title: Blog
-description: Latest articles, tutorials, and updates
+description: "Every guide on The Bag Vault, in one place."
 permalink: /blog/
-pagination:
-  enabled: true
-  collection: posts
 ---
+
+{% if site.posts.size > 0 %}
+  {% for post in site.posts %}
+  <article class="post-preview">
+    <a href="{{ post.url | relative_url }}">
+      <h2 class="post-title">{{ post.title }}</h2>
+      {% if post.subtitle %}
+      <h3 class="post-subtitle">{{ post.subtitle }}</h3>
+      {% else %}
+      <h3 class="post-subtitle">{{ post.excerpt | strip_html | truncatewords: 24 }}</h3>
+      {% endif %}
+    </a>
+    <p class="post-meta">
+      By {{ post.author | default: site.author.name }}
+      on {{ post.date | date: '%B %-d, %Y' }}
+      &middot; {% include read_time.html content=post.content %}
+    </p>
+  </article>
+  <hr>
+  {% endfor %}
+{% else %}
+  <p class="topic-intro">The first guides are being researched and written. Good handbag advice takes time — checking construction details, resale data and care instructions rather than repeating marketing copy.</p>
+  <p>While you wait, these sections cover the questions readers ask most:</p>
+  <ul>
+    <li><a href="{{ '/guides/' | relative_url }}">Handbag Guides</a> — leather types, construction, size and cost per wear.</li>
+    <li><a href="{{ '/pre-owned/' | relative_url }}">Pre-Owned &amp; Resale</a> — what to inspect and what to ask before buying second-hand.</li>
+    <li><a href="{{ '/care/' | relative_url }}">Care &amp; Maintenance</a> — storage, cleaning and repair habits.</li>
+  </ul>
+  <p>You can also <a href="{{ '/feed.xml' | relative_url }}">subscribe to the RSS feed</a> to see new guides as they are published.</p>
+{% endif %}
