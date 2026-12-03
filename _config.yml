@@ -21,6 +21,8 @@ author:
 # The contact form posts directly to a Google Form. The form ID and field
 # names live in _includes/contact-form.html; no server or API key is needed.
 
+lead_endpoint: "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY842G5fYnlvJljyTKQDX_ANl1DhVQ/formResponse"
+
 # Build settings
 markdown: kramdown
 permalink: /blog/:title/
