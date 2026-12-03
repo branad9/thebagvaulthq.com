@@ -2,6 +2,18 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="theme-storage-key" content="bv-theme">
+  <meta name="search-index" content="{{ '/search.json' | relative_url }}">
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('bv-theme');
+        var dark = stored === 'dark' || (!stored && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
 
   {%- if page.url == "/" or page.title == nil -%}
   <title>{{ site.title }}</title>
@@ -16,7 +28,7 @@
   <meta name="keywords" content="{{ site.keywords | escape }}">
   {%- endif -%}
 
-  <meta name="theme-color" content="#2f2419">
+  <meta name="theme-color" content="#2f2419" data-light="#2f2419" data-dark="#14110d">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

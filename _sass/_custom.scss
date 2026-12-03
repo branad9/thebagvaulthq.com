@@ -472,3 +472,608 @@ footer.site-footer {
         padding: 24px 22px;
     }
 }
+
+// ---------------------------------------------------------------------------
+// Interactive layer: sticky navigation, theme switch, search, back to top
+// ---------------------------------------------------------------------------
+
+:root {
+    --bv-bg: #fbf7f0;
+    --bv-surface: #fffdf9;
+    --bv-surface-soft: #f2eadf;
+    --bv-text: #241b13;
+    --bv-text-soft: #5c4a39;
+    --bv-line: #e2d6c6;
+    --bv-accent: #8a6a45;
+    --bv-accent-strong: #6f5233;
+    --bv-nav-bg: rgba(251, 247, 240, 0.96);
+    --bv-shadow: rgba(36, 27, 19, 0.12);
+}
+
+html {
+    color-scheme: light;
+}
+
+#mainNav.fixed-top {
+    position: sticky;
+    top: 0;
+}
+
+#mainNav {
+    z-index: 1030;
+    transition: box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+#mainNav.is-scrolled {
+    box-shadow: 0 10px 30px var(--bv-shadow);
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-left: 6px;
+    padding: 0;
+    border: 1px solid $bv-line;
+    border-radius: 50%;
+    background: transparent;
+    color: $bv-ink;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+
+    &:hover,
+    &:focus {
+        color: $bv-accent-dark;
+        border-color: $bv-accent;
+        outline: none;
+    }
+
+    .icon-sun {
+        display: none;
+    }
+}
+
+html[data-theme="dark"] .theme-toggle .icon-sun {
+    display: block;
+}
+
+html[data-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+}
+
+.nav-search {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 12px;
+    padding: 2px 4px 2px 10px;
+    border: 1px solid $bv-line;
+    border-radius: 2px;
+    background: #fff;
+
+    input {
+        width: 110px;
+        padding: 4px;
+        border: 0;
+        background: transparent;
+        color: $bv-ink;
+        font-family: "Karla", sans-serif;
+        font-size: 12px;
+
+        &:focus {
+            outline: none;
+        }
+    }
+
+    button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px;
+        border: 0;
+        background: transparent;
+        color: $bv-accent-dark;
+        cursor: pointer;
+    }
+}
+
+// --- Five-point bag check -------------------------------------------------
+
+.bag-check {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
+    gap: 48px;
+    margin: 54px 0 30px;
+    padding: 36px 0 6px;
+    border-top: 1px solid $bv-line;
+}
+
+.bag-check__intro {
+    .section-heading {
+        margin-top: 10px;
+    }
+
+    p {
+        color: $bv-ink-soft;
+        font-size: 16px;
+    }
+}
+
+.eyebrow--ink {
+    color: $bv-accent-dark;
+}
+
+.text-link {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.bag-check__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: bag-check;
+
+    li {
+        display: grid;
+        grid-template-columns: 42px minmax(0, 1fr);
+        gap: 16px;
+        padding: 18px 0;
+        border-bottom: 1px solid $bv-line;
+    }
+
+    li:first-child {
+        padding-top: 0;
+    }
+
+    h3 {
+        margin: 0 0 4px;
+        font-size: 24px;
+    }
+
+    p {
+        margin: 0;
+        color: $bv-ink-soft;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+.bag-check__num {
+    font-family: "Karla", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: $bv-accent;
+    padding-top: 6px;
+}
+
+// --- Search ---------------------------------------------------------------
+
+.search-page {
+    max-width: 820px;
+}
+
+.search-page-form {
+    display: flex;
+    gap: 10px;
+    margin: 8px 0 10px;
+
+    input {
+        flex: 1;
+        min-width: 0;
+        padding: 14px 16px;
+        border: 1px solid $bv-line;
+        border-radius: 2px;
+        background: #fff;
+        color: $bv-ink;
+        font-family: "Karla", sans-serif;
+        font-size: 17px;
+
+        &:focus {
+            outline: none;
+            border-color: $bv-accent;
+            box-shadow: 0 0 0 3px rgba(138, 106, 69, 0.14);
+        }
+    }
+
+    button {
+        padding: 0 22px;
+        border: 1px solid $bv-ink;
+        border-radius: 2px;
+        background: $bv-ink;
+        color: #fff;
+        font-family: "Karla", sans-serif;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        cursor: pointer;
+
+        &:hover,
+        &:focus {
+            background: $bv-accent-dark;
+            border-color: $bv-accent-dark;
+        }
+    }
+}
+
+.search-status {
+    margin: 18px 0 0;
+    color: #8f7f6c;
+    font-size: 13px;
+}
+
+.search-results {
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.search-result {
+    padding: 22px 0;
+    border-bottom: 1px solid $bv-line;
+}
+
+.search-result-link {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $bv-ink;
+
+    &:hover,
+    &:focus {
+        color: $bv-accent-dark;
+        text-decoration: none;
+    }
+}
+
+.search-result-kind {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $bv-accent;
+    vertical-align: middle;
+}
+
+.search-result-snippet {
+    margin: 6px 0 0;
+    max-width: 720px;
+    color: $bv-ink-soft;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+// --- Contact form ---------------------------------------------------------
+
+.contact-form {
+    max-width: 620px;
+    margin-top: 24px;
+
+    .form-field {
+        margin-bottom: 18px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: $bv-ink-soft;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid $bv-line;
+        border-radius: 2px;
+        background: #fff;
+        color: $bv-ink;
+        font-family: "Karla", sans-serif;
+        font-size: 16px;
+
+        &:focus {
+            outline: none;
+            border-color: $bv-accent;
+            box-shadow: 0 0 0 3px rgba(138, 106, 69, 0.14);
+        }
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    small {
+        display: block;
+        margin-top: 5px;
+        color: #8f7f6c;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .hp-field {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
+}
+
+.form-status {
+    max-width: 620px;
+    padding: 16px 18px;
+    border: 1px solid $bv-line;
+    border-left: 3px solid $bv-accent;
+    background: $bv-paper-deep;
+    color: $bv-ink-soft;
+}
+
+// --- Back to top ----------------------------------------------------------
+
+.to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 1040;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid $bv-ink;
+    border-radius: 50%;
+    background: $bv-ink;
+    color: #fff;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+
+    &.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    &:hover,
+    &:focus {
+        background: $bv-accent-dark;
+        border-color: $bv-accent-dark;
+    }
+}
+
+.to-top[hidden] {
+    display: none;
+}
+
+// --- Dark mode ------------------------------------------------------------
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    body {
+        background-color: #14110d;
+        color: #efe7db;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .h1, .h2, .h3, .h4, .h5, .h6 {
+        color: #f4ede3;
+    }
+
+    a {
+        color: #d6a86a;
+
+        &:hover,
+        &:focus {
+            color: #f4ede3;
+        }
+    }
+
+    blockquote {
+        color: #cdbfae;
+    }
+
+    #mainNav,
+    #mainNav.is-fixed {
+        background-color: rgba(20, 17, 13, 0.96);
+        border-color: #3a3128;
+    }
+
+    #mainNav .navbar-brand,
+    #mainNav .navbar-toggler,
+    #mainNav .navbar-nav > li.nav-item > a {
+        color: #f4ede3;
+    }
+
+    #mainNav .navbar-nav > li.nav-item > a:hover,
+    #mainNav .navbar-nav > li.nav-item > a:focus {
+        color: #d6a86a;
+    }
+
+    .theme-toggle {
+        border-color: #3a3128;
+        color: #f4ede3;
+    }
+
+    .nav-search {
+        background: #1e1913;
+        border-color: #3a3128;
+
+        input {
+            color: #efe7db;
+        }
+
+        button {
+            color: #d6a86a;
+        }
+    }
+
+    .section-heading,
+    .bag-check,
+    .bag-check__list li,
+    .search-result {
+        border-color: #3a3128;
+    }
+
+    .topic-card,
+    .checklist,
+    .search-page-form input,
+    .contact-form input[type="text"],
+    .contact-form input[type="email"],
+    .contact-form input[type="tel"],
+    .contact-form textarea {
+        background: #1e1913;
+        border-color: #3a3128;
+        color: #efe7db;
+    }
+
+    .topic-card {
+        &:hover,
+        &:focus {
+            color: #f4ede3;
+            border-color: #d6a86a;
+        }
+
+        p {
+            color: #c9baa8;
+        }
+    }
+
+    .about-teaser {
+        background: #241d16;
+        border-left-color: #d6a86a;
+    }
+
+    .bag-check__intro p,
+    .bag-check__list p,
+    .empty-state p,
+    .topic-intro,
+    .post-preview > a > .post-subtitle,
+    .search-result-snippet,
+    .form-status {
+        color: #c9baa8;
+    }
+
+    .post-preview > .post-meta,
+    .post-disclosure,
+    .search-status,
+    .contact-form small {
+        color: #a59685;
+    }
+
+    .post-body th {
+        background: #241d16;
+    }
+
+    .post-body th,
+    .post-body td,
+    .post-disclosure {
+        border-color: #3a3128;
+    }
+
+    .btn-primary,
+    .search-page-form button {
+        background: #d6a86a;
+        border-color: #d6a86a;
+        color: #1b140d;
+
+        &:hover,
+        &:focus,
+        &:active {
+            background: #f0c98b;
+            border-color: #f0c98b;
+            color: #1b140d;
+        }
+    }
+
+    footer.site-footer {
+        background: #0f0c09;
+    }
+
+    .form-status {
+        background: #1e1913;
+        border-color: #3a3128;
+        border-left-color: #d6a86a;
+    }
+
+    .to-top {
+        background: #d6a86a;
+        border-color: #d6a86a;
+        color: #1b140d;
+
+        &:hover,
+        &:focus {
+            background: #f0c98b;
+            border-color: #f0c98b;
+        }
+    }
+}
+
+// --- Responsive -----------------------------------------------------------
+
+@media (max-width: 991px) {
+    .nav-search {
+        width: 100%;
+        margin: 10px 0 4px;
+        padding: 6px 8px 6px 12px;
+
+        input {
+            flex: 1;
+            width: auto;
+            font-size: 14px;
+        }
+    }
+
+    .theme-toggle {
+        margin: 4px 0 10px;
+    }
+
+    .nav-theme-item {
+        display: flex;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 767px) {
+    .bag-check {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 40px;
+        padding-top: 26px;
+    }
+
+    .bag-check__intro .section-heading {
+        margin-top: 8px;
+    }
+
+    .search-page-form {
+        flex-direction: column;
+    }
+
+    .search-page-form button {
+        padding: 13px 18px;
+    }
+
+    .search-result-link {
+        font-size: 24px;
+    }
+
+    .to-top {
+        right: 16px;
+        bottom: 16px;
+    }
+}

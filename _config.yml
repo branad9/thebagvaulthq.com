@@ -18,10 +18,8 @@ author:
   bio: "Arvind Sharma is a Mumbai-based writer and software developer who researches before every purchase. On The Bag Vault he turns that habit into clear, practical guides on choosing, caring for and buying designer handbags, new and pre-owned."
   location: "Mumbai, India"
 
-# Contact form. Create a free form at https://formspree.io and paste the
-# endpoint here (it looks like https://formspree.io/f/abcdwxyz).
-# Until it is set, the contact page shows a short "form coming soon" notice.
-contact_form_endpoint: ""
+# The contact form posts directly to a Google Form. The form ID and field
+# names live in _includes/contact-form.html; no server or API key is needed.
 
 # Build settings
 markdown: kramdown
