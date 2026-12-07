@@ -47,7 +47,7 @@ A well-cared-for bag lasts far longer and holds its value better.
 - I have read the seller’s written return and authentication policy
 - I know how I will store and care for the bag
 
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## How this site works
 

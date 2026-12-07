@@ -72,7 +72,7 @@ Our [pre-owned buying guide]({{ '/pre-owned/' | relative_url }}) covers what els
 - I have tested the dimensions against my phone, wallet and daily items
 - I have checked whether a laptop or tablet fits inside, not just the outer width
 - For pre-owned, I have asked for measurements with a ruler photo
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

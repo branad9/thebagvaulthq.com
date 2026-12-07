@@ -70,7 +70,7 @@ A seller who answers questions clearly and puts the return terms in writing is a
 - The lining is clean, neat and securely attached
 - The bag stands or slouches evenly, and the handles are symmetrical
 - I have read the seller’s written return and authentication policy
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

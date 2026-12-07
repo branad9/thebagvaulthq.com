@@ -89,7 +89,7 @@ Also ask whether any hardware has been replaced. Our [pre-owned buying guide]({{
 - The plating is even, without bubbling or flaking
 - Metal edges are smooth, and feet are firmly attached
 - I know which hardware, if any, has been replaced or repaired
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

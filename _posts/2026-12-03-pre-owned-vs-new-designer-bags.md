@@ -95,7 +95,7 @@ If you are unsure, a good compromise is a pre-owned bag in very good condition f
 - I have checked photos of the corners, base, handles, hardware and interior
 - I know how the seller authenticates bags, and whether I want independent checking
 - I am paying by a method with buyer protection
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

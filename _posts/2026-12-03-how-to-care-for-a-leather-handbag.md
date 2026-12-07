@@ -65,7 +65,7 @@ Our [handbag guide]({{ '/guides/' | relative_url }}) explains leather types and 
 - I do not dry it with heat
 - I avoid overfilling it and keep it away from dark dyes and liquids
 - I take small repairs to a professional early
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

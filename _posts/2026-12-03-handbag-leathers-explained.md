@@ -77,7 +77,7 @@ Always read how the retailer describes the leather and ask if the details are mi
 - How does this leather mark, and how will it age?
 - Does it need special care, such as for suede or patent?
 - For exotic skins, is the paperwork available?
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

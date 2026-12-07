@@ -79,7 +79,7 @@ Whatever you choose, inspect the leather, stitching, edges, hardware, lining and
 - The colour works with most of my wardrobe
 - I have a budget that includes care and possible repairs
 - I have checked the quality and read the seller’s return policy
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 
