@@ -6,15 +6,71 @@ layout: default
 <header class="masthead masthead-home">
   <div class="overlay"></div>
   <div class="container">
-    <div class="row">
-      <div class="col-lg-9 col-md-11 mx-auto">
-        <div class="site-heading">
-          <span class="eyebrow">Independent handbag guides</span>
-          <h1>{{ site.short_title | default: site.title }}</h1>
-          <span class="subheading">{{ site.slogan }}</span>
+    <div class="masthead__topline">
+      <span>Designer handbags, examined</span>
+      <span class="masthead__topline-line" aria-hidden="true"></span>
+      <span>{{ site.author.location | default: "Independent editorial" }}</span>
+    </div>
+
+    <div class="masthead__grid">
+      <div class="site-heading">
+        <span class="eyebrow"><span class="eyebrow__rule"></span>Independent handbag guides</span>
+        <h1>{% assign title_words = site.short_title | default: site.title | split: " " %}{% for word in title_words %}{% if forloop.last %}<em>{{ word }}</em>{% else %}{{ word }} {% endif %}{% endfor %}</h1>
+        <p class="subheading">{{ site.slogan }}</p>
+      </div>
+
+      <div class="masthead__plate" aria-hidden="true">
+        <div class="masthead__plate-frame">
+          <span class="masthead__plate-label">Plate I</span>
+          <svg class="masthead__engraving" viewBox="0 0 260 320" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <g stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M40 286h180" opacity=".45"/>
+              <path d="M52 292h156" opacity=".22"/>
+              <path d="M96 132V106c0-22 15-38 34-38s34 16 34 38v26"/>
+              <path d="M104 132v-26c0-16 11-28 26-28s26 12 26 28v26" opacity=".5"/>
+              <path d="M62 132h136l10 130c.4 6-4 11-10 11H62c-6 0-10.4-5-10-11l10-130Z"/>
+              <path d="M62 132h136l4 56c.2 3-2 6-5 6H63c-3 0-5.2-3-5-6l4-56Z"/>
+              <path d="M58 188h144" opacity=".55"/>
+              <rect x="121" y="180" width="18" height="16" rx="3"/>
+              <path d="M126 180v-5h8v5"/>
+              <path d="M70 140h120" stroke-dasharray="2 5" opacity=".75"/>
+              <path d="M66 206v48M194 206v48" stroke-dasharray="2 5" opacity=".45"/>
+              <path d="M170 214l18 46M178 212l17 44M186 210l16 42" opacity=".16"/>
+              <path d="M86 214l-12 46M94 212l-13 44" opacity=".16"/>
+              <path d="M130 40l10 12-10 12-10-12 10-12Z" opacity=".7"/>
+            </g>
+          </svg>
+          <span class="masthead__plate-caption">Calfskin &middot; Brass</span>
         </div>
       </div>
     </div>
+
+    <nav class="masthead__index" aria-label="Sections">
+      <a href="{{ '/guides/' | relative_url }}">
+        <span class="masthead__index-num">01</span>
+        <span class="masthead__index-body">
+          <strong>Handbag Guides</strong>
+          <small>Leather, construction, size</small>
+        </span>
+        <span class="masthead__index-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="{{ '/pre-owned/' | relative_url }}">
+        <span class="masthead__index-num">02</span>
+        <span class="masthead__index-body">
+          <strong>Pre-Owned &amp; Resale</strong>
+          <small>Inspection, paperwork, value</small>
+        </span>
+        <span class="masthead__index-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="{{ '/care/' | relative_url }}">
+        <span class="masthead__index-num">03</span>
+        <span class="masthead__index-body">
+          <strong>Care &amp; Maintenance</strong>
+          <small>Storage, cleaning, repair</small>
+        </span>
+        <span class="masthead__index-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </nav>
   </div>
 </header>
 
@@ -26,40 +82,146 @@ layout: default
 
       <!-- Start here -->
       <section class="start-here" aria-labelledby="start-here-title">
-        <h2 class="section-heading" id="start-here-title">Start with the basics</h2>
+        <div class="section-head">
+          <span class="section-head__index" aria-hidden="true">01</span>
+          <div class="section-head__body">
+            <span class="eyebrow eyebrow--ink">Start here</span>
+            <h2 class="section-heading" id="start-here-title">Start with the basics</h2>
+          </div>
+          <p class="section-head__note">Three sections. One buying decision.</p>
+        </div>
+
         <div class="row">
           <div class="col-md-4">
             <a class="topic-card" href="{{ '/guides/' | relative_url }}">
-              <span class="topic-card__kicker">01</span>
+              <span class="topic-card__index" aria-hidden="true">01</span>
+              <span class="topic-card__kicker">The essentials</span>
               <h3>Handbag Guides</h3>
               <p>How to judge leather, construction and size before you spend.</p>
+              <span class="topic-card__cta">Explore the section <span aria-hidden="true">&rarr;</span></span>
             </a>
           </div>
           <div class="col-md-4">
             <a class="topic-card" href="{{ '/pre-owned/' | relative_url }}">
-              <span class="topic-card__kicker">02</span>
+              <span class="topic-card__index" aria-hidden="true">02</span>
+              <span class="topic-card__kicker">The market</span>
               <h3>Pre-Owned &amp; Resale</h3>
               <p>What to inspect, what to ask and how resale value really works.</p>
+              <span class="topic-card__cta">Explore the section <span aria-hidden="true">&rarr;</span></span>
             </a>
           </div>
           <div class="col-md-4">
             <a class="topic-card" href="{{ '/care/' | relative_url }}">
-              <span class="topic-card__kicker">03</span>
+              <span class="topic-card__index" aria-hidden="true">03</span>
+              <span class="topic-card__kicker">The long run</span>
               <h3>Care &amp; Maintenance</h3>
               <p>Storage, cleaning and repair habits that add years to a bag.</p>
+              <span class="topic-card__cta">Explore the section <span aria-hidden="true">&rarr;</span></span>
             </a>
           </div>
+        </div>
+      </section>
+
+      <section class="editorial-quote" aria-label="House note">
+        <span class="editorial-quote__mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>A good bag is not the one that photographs best. It is the one you still reach for after the novelty has worn off.</blockquote>
+        <p class="editorial-quote__cite">The Bag Vault</p>
+      </section>
+
+      <!-- Anatomy plate -->
+      <section class="anatomy" aria-labelledby="anatomy-title">
+        <div class="anatomy__intro">
+          <span class="eyebrow eyebrow--ink">Anatomy</span>
+          <h2 class="section-heading" id="anatomy-title">What you are paying for</h2>
+          <p>A handbag is a stack of small decisions: the hide, the seams, the hardware, the lining. Read the plate, then read the price.</p>
+        </div>
+
+        <div class="anatomy__grid">
+          <figure class="anatomy__plate">
+            <span class="anatomy__plate-label">Plate II</span>
+            <svg class="anatomy__engraving" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Line drawing of a handbag with four numbered construction points">
+              <g stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M93 152h214l16 196c.5 6-4.2 11-10.2 11H87.2c-6 0-10.7-5-10.2-11l16-196Z"/>
+                <path d="M96 152h208l-8 86c-.5 5.4-5 9.5-10.4 9.5H114.4c-5.4 0-9.9-4.1-10.4-9.5l-8-86Z"/>
+                <path d="M140 152V108c0-30 26-54 60-54s60 24 60 54v44"/>
+                <path d="M151 152v-44c0-24 21-43 49-43s49 19 49 43v44" opacity=".45"/>
+                <path d="M106 168h188" stroke-dasharray="2 6" opacity=".6"/>
+                <path d="M112 246h176" stroke-dasharray="2 6" opacity=".6"/>
+                <rect x="188" y="238" width="24" height="17" rx="3"/>
+                <path d="M194 238v-6h12v6"/>
+                <path d="M122 262v72M278 262v72" stroke-dasharray="2 6" opacity=".4"/>
+                <path d="M126 352h148" opacity=".5"/>
+                <path d="M133 358h134" opacity=".25"/>
+                <path d="M183 286h34" stroke-width="3" opacity=".55"/>
+                <path d="M183 286h34" stroke-width="1" opacity=".6"/>
+                <circle cx="318" cy="112" r="15"/>
+                <path d="M311 200l-14-14"/>
+                <circle cx="318" cy="206" r="15"/>
+                <path d="M300 288l-18-12"/>
+                <circle cx="318" cy="298" r="15"/>
+                <path d="M298 350l-26 6"/>
+                <circle cx="318" cy="356" r="15"/>
+                <path d="M196 98l-52-24" opacity=".55"/>
+                <path d="M108 88h-58" opacity=".35"/>
+                <path d="M318 112h-34" opacity=".4"/>
+                <path d="M118 232h-30" opacity=".35"/>
+              </g>
+              <g font-family="Karla, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="currentColor" text-anchor="middle">
+                <text x="318" y="117">01</text>
+                <text x="318" y="211">02</text>
+                <text x="318" y="303">03</text>
+                <text x="318" y="361">04</text>
+              </g>
+            </svg>
+            <figcaption>Fig. 01 &mdash; Section through a framed bag</figcaption>
+          </figure>
+
+          <ol class="anatomy__list">
+            <li>
+              <span class="anatomy__num">01</span>
+              <div>
+                <h3>The leather</h3>
+                <p>Even grain, a soft hand and creases that fall naturally. A hide with character ages better than one corrected into uniformity.</p>
+              </div>
+            </li>
+            <li>
+              <span class="anatomy__num">02</span>
+              <div>
+                <h3>The seams</h3>
+                <p>Straight, tight stitching with a clean edge. Corners, handles and strap anchors take the stress, so inspect them first.</p>
+              </div>
+            </li>
+            <li>
+              <span class="anatomy__num">03</span>
+              <div>
+                <h3>The hardware</h3>
+                <p>Zips that run without catching, clasps that snap once, plating that is even at the corners. It is the first thing to fail.</p>
+              </div>
+            </li>
+            <li>
+              <span class="anatomy__num">04</span>
+              <div>
+                <h3>The lining</h3>
+                <p>Seams, stains and odour. A replacement lining is skilled work, and often costs more than the bag is worth.</p>
+              </div>
+            </li>
+          </ol>
         </div>
       </section>
 
       <!-- Five-point bag check -->
       <section class="bag-check" aria-labelledby="bag-check-title">
         <div class="bag-check__intro">
+          <div class="bag-check__stamp" aria-hidden="true">
+            <span>05</span>
+            <small>checks</small>
+          </div>
           <span class="eyebrow eyebrow--ink">Before you buy</span>
           <h2 class="section-heading" id="bag-check-title">The five-point bag check</h2>
           <p>Run these five checks before you commit. They catch most of the expensive mistakes, whether the bag is new or pre-owned.</p>
           <a class="text-link" href="{{ '/guides/' | relative_url }}">Read the full buying guide &rarr;</a>
         </div>
+
         <ol class="bag-check__list">
           <li>
             <span class="bag-check__num">01</span>
@@ -102,23 +264,29 @@ layout: default
       <!-- Latest posts -->
       {% if site.posts.size > 0 %}
       <section class="latest-posts" aria-labelledby="latest-title">
-        <h2 class="section-heading" id="latest-title">Latest guides</h2>
-        {% for post in site.posts limit: 5 %}
-        <article class="post-preview">
-          <a href="{{ post.url | relative_url }}">
-            <h2 class="post-title">{{ post.title }}</h2>
-            {% if post.subtitle %}
-            <h3 class="post-subtitle">{{ post.subtitle }}</h3>
-            {% else %}
-            <h3 class="post-subtitle">{{ post.excerpt | strip_html | truncatewords: 18 }}</h3>
-            {% endif %}
-          </a>
-          <p class="post-meta">By {{ post.author | default: site.author.name }} on {{ post.date | date: '%B %-d, %Y' }}</p>
-        </article>
-        <hr>
-        {% endfor %}
-        <div class="clearfix">
-          <a class="btn btn-primary float-right" href="{{ '/blog/' | relative_url }}">Read all guides &rarr;</a>
+        <div class="section-head">
+          <span class="section-head__index" aria-hidden="true">03</span>
+          <div class="section-head__body">
+            <span class="eyebrow eyebrow--ink">The journal</span>
+            <h2 class="section-heading" id="latest-title">Latest guides</h2>
+          </div>
+          <a class="section-head__link" href="{{ '/blog/' | relative_url }}">All guides <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="journal-list">
+          {% for post in site.posts limit: 5 %}
+          <article class="journal-item">
+            <div class="journal-item__date">
+              <span>{{ post.date | date: '%d' }}</span>
+              <small>{{ post.date | date: '%b %Y' }}</small>
+            </div>
+            <div class="journal-item__body">
+              <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+              <p>{% if post.subtitle %}{{ post.subtitle }}{% else %}{{ post.excerpt | strip_html | truncatewords: 18 }}{% endif %}</p>
+            </div>
+            <span class="journal-item__arrow" aria-hidden="true">&rarr;</span>
+          </article>
+          {% endfor %}
         </div>
       </section>
       {% else %}
@@ -130,9 +298,16 @@ layout: default
 
       <!-- About teaser -->
       <section class="about-teaser">
-        <h2 class="section-heading">Who writes this</h2>
-        <p>{{ site.author.bio }}</p>
-        <p><a href="{{ '/about/' | relative_url }}">Read more about The Bag Vault &rarr;</a></p>
+        <div class="about-teaser__plate" aria-hidden="true">
+          <span class="about-teaser__monogram">BV</span>
+          <span class="about-teaser__est">Independent editorial</span>
+        </div>
+        <div class="about-teaser__body">
+          <span class="eyebrow">The editor</span>
+          <h2 class="section-heading">Who writes this</h2>
+          <p>{{ site.author.bio }}</p>
+          <a href="{{ '/about/' | relative_url }}">Read more about The Bag Vault &rarr;</a>
+        </div>
       </section>
 
     </div>

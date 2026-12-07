@@ -74,12 +74,12 @@ Do not treat a handbag as an investment. Treat resale value as a nice bonus if i
 
 <div class="checklist" markdown="1">
 
-- ✅ I have compared the asking price with several recent sales.
-- ✅ I have close-up photos of corners, handles, hardware and interior.
-- ✅ I know whether the bag has been repaired or altered.
-- ✅ I have the serial or date code in writing.
-- ✅ I understand the return policy and who pays return shipping.
-- ✅ I am paying through a method with buyer protection.
+- I have compared the asking price with several recent sales.
+- I have close-up photos of corners, handles, hardware and interior.
+- I know whether the bag has been repaired or altered.
+- I have the serial or date code in writing.
+- I understand the return policy and who pays return shipping.
+- I am paying through a method with buyer protection.
 
 </div>
 

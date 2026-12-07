@@ -89,12 +89,12 @@ If you are unsure, a good compromise is a pre-owned bag in very good condition f
 
 ## Your decision checklist
 
-- ✅ I have compared the price of the new bag with several pre-owned listings
-- ✅ I have added shipping, duties and possible repair costs to the pre-owned price
-- ✅ I have read the seller’s condition definitions and return policy
-- ✅ I have checked photos of the corners, base, handles, hardware and interior
-- ✅ I know how the seller authenticates bags, and whether I want independent checking
-- ✅ I am paying by a method with buyer protection
+- I have compared the price of the new bag with several pre-owned listings
+- I have added shipping, duties and possible repair costs to the pre-owned price
+- I have read the seller’s condition definitions and return policy
+- I have checked photos of the corners, base, handles, hardware and interior
+- I know how the seller authenticates bags, and whether I want independent checking
+- I am paying by a method with buyer protection
 {: style="list-style:none; padding-left:0; line-height:1.9;"}
 
 ## Final thoughts

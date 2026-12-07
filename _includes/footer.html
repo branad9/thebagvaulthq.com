@@ -3,6 +3,10 @@
   <div class="container">
     <div class="row">
       <div class="col-lg-8 col-md-10 mx-auto">
+        <div class="footer-brand text-center">
+          <a class="footer-title" href="{{ '/' | relative_url }}">{{ site.short_title | default: site.title }}</a>
+          <p class="footer-tagline">{{ site.slogan }}</p>
+        </div>
         <ul class="list-inline footer-links text-center">
           <li class="list-inline-item"><a href="{{ '/about/' | relative_url }}">About</a></li>
           <li class="list-inline-item"><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
