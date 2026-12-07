@@ -70,8 +70,21 @@
       nav.classList.toggle('is-scrolled', window.scrollY > 8);
     }
 
+    // The nav is fixed so it can never scroll away. Keep the page offset in
+    // sync with its real rendered height (webfonts, breakpoints, wrapping).
+    function syncNavHeight() {
+      if (nav.querySelector('.navbar-collapse.show, .navbar-collapse.collapsing')) return;
+      var height = Math.round(nav.getBoundingClientRect().height);
+      if (height > 0) doc.documentElement.style.setProperty('--bv-nav-h', height + 'px');
+    }
+
     onScroll();
+    syncNavHeight();
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', syncNavHeight);
+    window.addEventListener('load', syncNavHeight);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(syncNavHeight);
+    if (window.ResizeObserver) new ResizeObserver(syncNavHeight).observe(nav);
 
     Array.prototype.forEach.call(nav.querySelectorAll('.nav-link, .page-link, .dropdown-item'), function (link) {
       link.addEventListener('click', function () {

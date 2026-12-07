@@ -1,0 +1,50 @@
+---
+layout: page
+title: Sitemap
+description: "Every page and guide on The Bag Vault in one index."
+permalink: /sitemap/
+---
+
+<p class="topic-intro">A plain-text index of the whole site. Use it when you want to reach a page directly rather than browse the Journal. Search engines can use the <a href="{{ '/sitemap.xml' | relative_url }}">XML sitemap</a> instead.</p>
+
+<section class="sitemap-section">
+  <h2>Start here</h2>
+  <ul class="sitemap-list">
+    <li><a href="{{ '/start-here/' | relative_url }}">Start here</a></li>
+    <li><a href="{{ '/guides/' | relative_url }}">Handbag Guides</a></li>
+    <li><a href="{{ '/pre-owned/' | relative_url }}">Pre-Owned &amp; Resale</a></li>
+    <li><a href="{{ '/care/' | relative_url }}">Care &amp; Maintenance</a></li>
+  </ul>
+</section>
+
+<section class="sitemap-section">
+  <h2>Journal</h2>
+  <ul class="sitemap-list">
+    <li><a href="{{ '/blog/' | relative_url }}">Journal — latest guides</a></li>
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+    <li><a href="{{ '/archive/' | relative_url }}">Full archive by year</a></li>
+  </ul>
+</section>
+
+<section class="sitemap-section">
+  <h2>The Vault</h2>
+  <ul class="sitemap-list">
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    <li><a href="{{ '/about/' | relative_url }}">About The Bag Vault</a></li>
+    <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+    <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+    <li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li>
+  </ul>
+</section>
+
+<section class="sitemap-section">
+  <h2>Legal</h2>
+  <ul class="sitemap-list">
+    <li><a href="{{ '/disclosure/' | relative_url }}">Affiliate Disclosure</a></li>
+    <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="{{ '/terms/' | relative_url }}">Terms of Use</a></li>
+  </ul>
+</section>

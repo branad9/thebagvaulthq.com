@@ -1,0 +1,40 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.short_title }}
+
+> {{ site.description }}
+
+The Bag Vault is an independent editorial site about choosing, buying and caring for designer handbags. It does not sell handbags and does not authenticate them. Content is written for people who want practical checks before spending money, new or pre-owned.
+
+## Start here
+
+- [Start here]({{ site.url }}/start-here/): A short path through the site for first-time buyers.
+- [Handbag Guides]({{ site.url }}/guides/): Leather, construction, size and cost per wear.
+- [Pre-Owned & Resale]({{ site.url }}/pre-owned/): What to inspect and ask before buying second-hand.
+- [Care & Maintenance]({{ site.url }}/care/): Storage, cleaning and repair habits.
+- [Journal]({{ site.url }}/blog/): The latest guides, five per page.
+- [Archive]({{ site.url }}/archive/): Every guide, grouped by year.
+- [HTML sitemap]({{ site.url }}/sitemap/): Every page in one index.
+
+## Journal
+
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | default: post.subtitle | strip_html | normalize_whitespace | truncatewords: 26 }}
+{% endfor %}
+
+## About the site
+
+- [About The Bag Vault]({{ site.url }}/about/): Who writes the site, why it exists and how it is funded.
+- [Contact]({{ site.url }}/contact/): Send a question or correction through the contact form.
+- [Affiliate Disclosure]({{ site.url }}/disclosure/): How affiliate links are used.
+- [Privacy Policy]({{ site.url }}/privacy/): What is collected and why.
+- [Terms of Use]({{ site.url }}/terms/): Terms for using the site.
+
+## Feeds and indexes
+
+- [RSS feed]({{ site.url }}/feed.xml)
+- [XML sitemap]({{ site.url }}/sitemap.xml)
+- [robots.txt]({{ site.url }}/robots.txt)

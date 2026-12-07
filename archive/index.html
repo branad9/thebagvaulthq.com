@@ -1,0 +1,30 @@
+---
+layout: page
+title: Archive
+description: "Every guide on The Bag Vault, grouped by year."
+permalink: /archive/
+---
+
+<p class="topic-intro">The complete index of everything published here, newest first. If you prefer a shorter feed, the <a href="{{ '/blog/' | relative_url }}">Journal</a> shows five recent entries at a time; this page holds the full list.</p>
+
+{% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in posts_by_year %}
+<section class="archive-year">
+  <h2 class="archive-year__title">{{ year.name }}</h2>
+  <ul class="archive-list">
+    {% for post in year.items %}
+    <li>
+      <span class="archive-list__date">{{ post.date | date: "%b %-d" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% if post.description %}
+      <span class="archive-list__sub">{{ post.description | strip_html | truncatewords: 22 }}</span>
+      {% elsif post.subtitle %}
+      <span class="archive-list__sub">{{ post.subtitle }}</span>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<p class="archive-footer">Looking for a particular page rather than a post? Use the <a href="{{ '/sitemap/' | relative_url }}">HTML sitemap</a> or the <a href="{{ '/search/' | relative_url }}">search page</a>.</p>

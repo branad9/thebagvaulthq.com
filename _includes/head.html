@@ -18,7 +18,11 @@
   {%- if page.url == "/" or page.title == nil -%}
   <title>{{ site.title }}</title>
   {%- else -%}
-  <title>{{ page.title }} | {{ site.short_title | default: site.title }}</title>
+  {%- assign head_title = page.title -%}
+  {%- if paginator and paginator.page > 1 -%}
+  {%- assign head_title = page.title | append: " — Page " | append: paginator.page -%}
+  {%- endif -%}
+  <title>{{ head_title }} | {{ site.short_title | default: site.title }}</title>
   {%- endif %}
   {% seo title=false %}
 
@@ -32,9 +36,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-
-  <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
