@@ -34,15 +34,30 @@ description: "Every guide on The Bag Vault, in one place."
     <span class="pagination__prev pagination__disabled" aria-disabled="true">Prev</span>
     {% endif %}
 
-    {% for number in (1..paginator.total_pages) %}
-      {% if number == paginator.page %}
-      <span class="pagination__page is-current" aria-current="page">{{ number }}</span>
-      {% elsif number == 1 %}
-      <a class="pagination__page" href="{{ '/blog/' | relative_url }}">{{ number }}</a>
-      {% else %}
-      <a class="pagination__page" href="{{ '/blog/page/' | append: number | append: '/' | relative_url }}">{{ number }}</a>
+    {% assign total_pages = paginator.total_pages %}
+    {% assign current_page = paginator.page %}
+    {% if total_pages <= 7 %}
+      {% for number in (1..total_pages) %}
+        {% include pagination-page.html number=number current=current_page %}
+      {% endfor %}
+    {% else %}
+      {% include pagination-page.html number=1 current=current_page %}
+      {% assign window_start = current_page | minus: 1 %}
+      {% assign window_end = current_page | plus: 1 %}
+      {% assign last_inner = total_pages | minus: 1 %}
+      {% if window_start < 2 %}{% assign window_start = 2 %}{% endif %}
+      {% if window_end > last_inner %}{% assign window_end = last_inner %}{% endif %}
+      {% if window_start > 2 %}
+      <span class="pagination__gap" aria-hidden="true">&hellip;</span>
       {% endif %}
-    {% endfor %}
+      {% for number in (window_start..window_end) %}
+        {% include pagination-page.html number=number current=current_page %}
+      {% endfor %}
+      {% if window_end < last_inner %}
+      <span class="pagination__gap" aria-hidden="true">&hellip;</span>
+      {% endif %}
+      {% include pagination-page.html number=total_pages current=current_page %}
+    {% endif %}
 
     {% if paginator.next_page %}
     <a class="pagination__next" rel="next" href="{{ paginator.next_page_path | relative_url }}">Next</a>

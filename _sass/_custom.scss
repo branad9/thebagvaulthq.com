@@ -1135,6 +1135,14 @@ header.masthead h1 em {
         opacity: 0.35;
         pointer-events: none;
     }
+
+    .pagination__gap {
+        min-width: 20px;
+        padding: 0 2px;
+        border: 0;
+        background: transparent;
+        color: var(--bv-muted);
+    }
 }
 
 .journal-list {
