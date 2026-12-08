@@ -9,34 +9,33 @@ Welcome to The Bag Vault. If you are new to designer handbags, the number of cho
 
 You do not need to read everything. Pick the stage you are at and start there.
 
-## Stage 1: Decide what you need
+## Start with these three
 
-Before you look at brands or prices, work out what you want the bag to do for you.
+* [How to Choose Your First Designer Bag: Shape, Size and Colour]({% post_url 2026-12-03-how-to-choose-your-first-designer-bag %})
+* [How to Spot a Quality Designer Bag: 7 Checks Before You Buy]({% post_url 2026-12-03-how-to-spot-a-quality-designer-bag %})
+* [Pre-Owned vs New Designer Bags: Which Is Better Value?]({% post_url 2026-12-03-pre-owned-vs-new-designer-bags %})
 
-* [How to Choose Your First Designer Bag: Shape, Size and Colour]({% post_url 2026-12-03-how-to-choose-your-first-designer-bag %}) walks you through matching a bag to your daily routine.
-* [Designer Bag Sizes Guide: Mini, Small, Medium and Large Explained]({% post_url 2026-12-03-designer-bag-sizes-guide %}) shows why size labels are unreliable and which measurements to check instead.
+## All guides by topic
 
-## Stage 2: Learn how to judge quality
+{% assign slugs = "handbag-guides,care-maintenance,pre-owned-resale" | split: "," %}
+{% assign names = "Handbag Guides,Care and Maintenance,Pre-Owned and Resale" | split: "," %}
 
-A high price does not guarantee good construction. These guides teach you what to look at.
+{% assign max_posts = 5 %}
+{% for slug in slugs %}
+{% assign topic_posts = site.categories[slug] %}
+{% if topic_posts.size > 0 %}
+### {{ names[forloop.index0] }}
 
-* [How to Spot a Quality Designer Bag: 7 Checks Before You Buy]({% post_url 2026-12-03-how-to-spot-a-quality-designer-bag %}) gives you a practical set of checks for leather, stitching, edges, hardware, lining and shape.
-* [Handbag Leathers Explained: Grades, Finishes and Textures]({% post_url 2026-12-03-handbag-leathers-explained %}) decodes terms such as full-grain, top-grain and “genuine leather”.
-* [Handbag Hardware Explained: Zips, Clasps, Chains and Plating]({% post_url 2026-12-03-handbag-hardware-explained %}) covers the metal parts that often fail first.
-
-## Stage 3: Choose how to buy
-
-Once you know what you want, decide whether to buy new or pre-owned.
-
-* [Pre-Owned vs New Designer Bags: Which Is Better Value?]({% post_url 2026-12-03-pre-owned-vs-new-designer-bags %}) compares price, condition, returns, authenticity and resale value.
-
-A note on authenticity: The Bag Vault does not authenticate handbags, and no guide can guarantee that a bag is genuine. For an expensive bag, buy from a seller with a clear, written authentication and return policy.
-
-## Stage 4: Look after your bag
-
-A well-cared-for bag lasts far longer and holds its value better.
-
-* [How to Care for a Leather Handbag: A Practical Guide]({% post_url 2026-12-03-how-to-care-for-a-leather-handbag %}) explains storage, cleaning, conditioning and when to see a repairer.
+<ul>
+{% for post in topic_posts limit: max_posts %}
+<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>: {{ post.description | escape }}</li>
+{% endfor %}
+</ul>
+{% if topic_posts.size > max_posts %}
+<p><em>{{ topic_posts.size | minus: max_posts }} more in this topic. <a href="{{ '/blog/' | relative_url }}">Browse all posts</a>.</em></p>
+{% endif %}
+{% endif %}
+{% endfor %}
 
 ## A short checklist before you buy
 
