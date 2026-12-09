@@ -20,7 +20,7 @@ Cost per wear is the total cost of owning a bag, divided by the number of times 
 
 For a quick estimate, start with the purchase price and your honest guess of how many times you will carry the bag. The numbers below use made-up amounts in a single currency, so you can see how the idea works.
 
-| | Bag A | Bag B |
+| Feature | Bag A | Bag B |
 |---|---|---|
 | Purchase price | 1,000 | 300 |
 | Estimated uses | 400 | 60 |

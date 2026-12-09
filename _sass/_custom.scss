@@ -480,6 +480,65 @@ header.masthead {
     gap: 3.5rem;
 }
 
+// Compact monogram seal on interior page and post heroes. It sits in a
+// grid column rather than over the copy, so a long title can never run
+// underneath it.
+.masthead__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(1.8rem, 4vw, 3.4rem);
+}
+
+.hero-seal {
+    justify-self: end;
+    width: clamp(132px, 14vw, 180px);
+    color: rgba(217, 185, 119, 0.88);
+    filter: drop-shadow(0 26px 44px rgba(0, 0, 0, 0.38));
+}
+
+.hero-seal__svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-seal__arc {
+    fill: currentColor;
+    font-family: "Karla", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3.4px;
+}
+
+.hero-seal__monogram {
+    fill: currentColor;
+    font-family: var(--bv-font-display);
+    font-size: 54px;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero-seal__caption {
+    fill: currentColor;
+    font-family: "Karla", sans-serif;
+    font-size: 7.4px;
+    font-weight: 700;
+    letter-spacing: 1.9px;
+    opacity: 0.82;
+}
+
+@media (max-width: 991.98px) {
+    .masthead__row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-seal {
+        display: none;
+    }
+}
+
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -1364,12 +1423,29 @@ header.masthead h1 em {
         border-collapse: collapse;
     }
 
+    /* Beautiful Jekyll gives every row a white (#fff / #f8f8f8) background
+       and #ccc borders. Without these overrides, dark mode renders light
+       body text on white rows. */
+    tr,
+    tr:nth-child(2n) {
+        background-color: transparent;
+    }
+
+    tr:nth-child(2n) {
+        background-color: var(--bv-surface);
+    }
+
     th,
     td {
         padding: 11px 13px;
+        border: 0;
         border-bottom: 1px solid var(--bv-line);
         text-align: left;
         vertical-align: top;
+    }
+
+    tr th {
+        border-top: 1px solid var(--bv-line);
     }
 
     th {
@@ -1377,6 +1453,15 @@ header.masthead h1 em {
         font-size: 10px;
         letter-spacing: 0.12em;
         text-transform: uppercase;
+    }
+
+    @media (max-width: 767px) {
+        table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
     }
 }
 

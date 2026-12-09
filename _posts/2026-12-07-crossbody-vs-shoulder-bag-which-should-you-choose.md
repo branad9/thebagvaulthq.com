@@ -54,7 +54,7 @@ Weight matters more than most people expect. Check the weight of the empty bag, 
 
 ## Quick comparison
 
-| | Shoulder bag | Crossbody bag |
+| Feature | Shoulder bag | Crossbody bag |
 |---|---|---|
 | **Comfort with a light load** | Very good | Very good |
 | **Comfort with a heavy load** | Can tire one shoulder | Usually more comfortable |

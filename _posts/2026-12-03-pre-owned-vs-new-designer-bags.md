@@ -36,7 +36,7 @@ Neither choice is always better. This guide compares the two on the points that 
 
 ## Side-by-side
 
-| | New | Pre-owned |
+| Feature | New | Pre-owned |
 |---|---|---|
 | **Price** | Full retail | Often lower, varies widely |
 | **Condition** | Perfect, known | Varies; needs checking |
