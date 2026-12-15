@@ -1,48 +1,52 @@
-<footer class="site-footer" aria-label="Site footer">
+<!-- Footer -->
+<footer class="site-footer">
   <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <p class="footer-brand__name">{{ site.Params.short_title | default site.Title }}</p>
-        <p class="footer-brand__tag">{{ site.Params.slogan }}</p>
-        <p class="footer-brand__desc">Independent guides to choosing, caring for and buying designer handbags, without the noise.</p>
-        <a class="footer-brand__mail" href="{{ "/contact/" | relURL }}">Contact</a>
-      </div>
+    <div class="footer-brand text-center">
+      <a class="footer-title" href="{{ "/" | relURL }}">{{ site.Params.short_title | default site.Title }}</a>
+      <p class="footer-tagline">{{ site.Params.slogan }}</p>
+    </div>
 
-      <div class="footer-col">
-        <p class="footer-col__title">Topics</p>
-        <ul class="footer-links">
-          <li><a href="{{ "/guides/" | relURL }}">Handbag Guides</a></li>
-          <li><a href="{{ "/pre-owned/" | relURL }}">Pre-Owned &amp; Resale</a></li>
-          <li><a href="{{ "/care/" | relURL }}">Care &amp; Maintenance</a></li>
+    <nav class="footer-nav" aria-label="Footer">
+      <div class="footer-nav__group">
+        <h2 class="footer-nav__title">Explore</h2>
+        <ul class="footer-nav__list">
+          <li><a href="{{ "/start-here/" | relURL }}">Start here</a></li>
+          <li><a href="{{ "/guides/" | relURL }}">Guides</a></li>
+          <li><a href="{{ "/pre-owned/" | relURL }}">Pre-Owned</a></li>
+          <li><a href="{{ "/care/" | relURL }}">Care</a></li>
           <li><a href="{{ "/blog/" | relURL }}">Journal</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <p class="footer-col__title">The Vault</p>
-        <ul class="footer-links">
-          <li><a href="{{ "/start-here/" | relURL }}">Start Here</a></li>
-          <li><a href="{{ "/search/" | relURL }}">Search</a></li>
           <li><a href="{{ "/archive/" | relURL }}">Archive</a></li>
-          <li><a href="{{ "/sitemap/" | relURL }}">Sitemap</a></li>
-          <li><a href="{{ "/about/" | relURL }}">About</a></li>
         </ul>
       </div>
 
-      <div class="footer-col">
-        <p class="footer-col__title">Information</p>
-        <ul class="footer-links">
+      <div class="footer-nav__group">
+        <h2 class="footer-nav__title">The Vault</h2>
+        <ul class="footer-nav__list">
+          <li><a href="{{ "/about/" | relURL }}">About</a></li>
+          <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+          <li><a href="{{ "/search/" | relURL }}">Search</a></li>
+          <li><a href="{{ "/sitemap/" | relURL }}">Sitemap</a></li>
+          <li><a href="{{ "/feed.xml" | relURL }}">RSS feed</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav__group">
+        <h2 class="footer-nav__title">Legal</h2>
+        <ul class="footer-nav__list">
           <li><a href="{{ "/disclosure/" | relURL }}">Affiliate Disclosure</a></li>
           <li><a href="{{ "/privacy/" | relURL }}">Privacy Policy</a></li>
           <li><a href="{{ "/terms/" | relURL }}">Terms of Use</a></li>
-          <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
         </ul>
       </div>
-    </div>
+    </nav>
 
-    <div class="footer-bottom">
-      <p class="footer-bottom__copy">&copy; {{ now.Format "2006" }} {{ site.Params.short_title | default site.Title }}. All rights reserved.</p>
-      <p class="footer-bottom__note">Independent editorial. Not affiliated with any brand.</p>
-    </div>
+    <p class="footer-note text-center">
+      The Bag Vault is an independent editorial site. Some links may be affiliate links;
+      see our <a href="{{ "/disclosure/" | relURL }}">affiliate disclosure</a>.
+      We do not authenticate handbags.
+    </p>
+    <p class="copyright text-muted text-center">
+      &copy; {{ now.Format "2006" }} {{ site.Params.author.name }} &middot; {{ site.Params.short_title | default site.Title }}
+    </p>
   </div>
 </footer>

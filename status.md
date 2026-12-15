@@ -61,3 +61,10 @@ Migration completed and Hugo builds cleanly. Jekyll source/templates were remove
 - Cause: UTF-8 BOM on `hugo.toml` (and also found/fixed BOM on `layouts/partials/head.html`, `layouts/shortcodes/contact-form.html`, `layouts/_default/single.html`).
 - Fix: removed BOM from those files; ensured `.github/workflows/hugo.yml` has no BOM.
 - Also bumped workflow `HUGO_VERSION` from `0.128.0` to `0.172.0` to match the Hugo version used for this migration.
+
+## Styling/layout fix (2026-12-15)
+- Reported symptom after deploy: site CSS/style looked awful.
+- Cause: the Hugo templates committed in the migration used a simplified home/layout structure and class names that did not match the original site design/CSS (e.g. simplified `index.html`, menu icon using Font Awesome without loading FA, and a non-matching page structure). The live deployed page also showed unexpected third-party scripts not present in source templates, indicating a stale/mismatched deployed HTML state.
+- Fix: restored original Jekyll-era layout structure in Hugo templates (home masthead/plates/index, topic cards, anatomy/check sections, journal list, about teaser, navbar/footer/post/page/blog/archive/sitemap structure) and added the missing Font Awesome stylesheet for the navbar icon. Removed UTF-8 BOM from `layouts/_default/baseof.html`.
+- Verification: local `hugo` build passes after fixes; generated `public/index.html` contains the expected design classes/sections and no tailwind/aos scripts. `public/assets/main.css` matches `static/assets/main.css`.
+- Next action: commit and push these template fixes so GitHub Pages deploys the corrected HTML (the CSS file itself was already present on the live site).

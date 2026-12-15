@@ -1,27 +1,32 @@
-<nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+<!-- Navigation -->
+<nav class="navbar navbar-expand-xl navbar-light fixed-top" id="mainNav" data-sticky-nav>
   <div class="container">
     <a class="navbar-brand" href="{{ "/" | relURL }}">{{ site.Params.short_title | default site.Title }}</a>
-    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false">
       Menu
-      <i class="fa fa-bars" aria-hidden="true"></i>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
     </button>
     <div class="collapse navbar-collapse" id="navbarResponsive">
-      <ul class="navbar-nav ml-auto align-items-lg-center">
-        <li class="nav-item"><a class="nav-link{{ if eq .RelPermalink "/" }} is-active{{ end }}" href="{{ "/" | relURL }}">Home</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/guides/" }} is-active{{ end }}" href="{{ "/guides/" | relURL }}">Guides</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/pre-owned/" }} is-active{{ end }}" href="{{ "/pre-owned/" | relURL }}">Pre-Owned</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/care/" }} is-active{{ end }}" href="{{ "/care/" | relURL }}">Care</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/blog/" }} is-active{{ end }}" href="{{ "/blog/" | relURL }}">Journal</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/start-here/" }} is-active{{ end }}" href="{{ "/start-here/" | relURL }}">Start Here</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/search/" }} is-active{{ end }}" href="{{ "/search/" | relURL }}">Search</a></li>
-        <li class="nav-item"><a class="nav-link{{ if hasPrefix .RelPermalink "/about/" }} is-active{{ end }}" href="{{ "/about/" | relURL }}">About</a></li>
-        <li class="nav-item nav-item--cta">
-          <a class="btn btn-primary nav-cta" href="{{ "/contact/" | relURL }}">Contact</a>
+      <ul class="navbar-nav ml-auto">
+        {{- $p := .RelPermalink -}}
+        <li class="nav-item{{ if eq $p "/start-here/" }} active{{ end }}"><a class="nav-link{{ if eq $p "/start-here/" }} active{{ end }}" href="{{ "/start-here/" | relURL }}"{{ if eq $p "/start-here/" }} aria-current="page"{{ end }}>Start here</a></li>
+        <li class="nav-item{{ if or (eq $p "/guides/") (hasPrefix $p "/guides/") }} active{{ end }}"><a class="nav-link{{ if or (eq $p "/guides/") (hasPrefix $p "/guides/") }} active{{ end }}" href="{{ "/guides/" | relURL }}"{{ if or (eq $p "/guides/") (hasPrefix $p "/guides/") }} aria-current="page"{{ end }}>Guides</a></li>
+        <li class="nav-item{{ if or (eq $p "/pre-owned/") (hasPrefix $p "/pre-owned/") }} active{{ end }}"><a class="nav-link{{ if or (eq $p "/pre-owned/") (hasPrefix $p "/pre-owned/") }} active{{ end }}" href="{{ "/pre-owned/" | relURL }}"{{ if or (eq $p "/pre-owned/") (hasPrefix $p "/pre-owned/") }} aria-current="page"{{ end }}>Pre-Owned</a></li>
+        <li class="nav-item{{ if or (eq $p "/care/") (hasPrefix $p "/care/") }} active{{ end }}"><a class="nav-link{{ if or (eq $p "/care/") (hasPrefix $p "/care/") }} active{{ end }}" href="{{ "/care/" | relURL }}"{{ if or (eq $p "/care/") (hasPrefix $p "/care/") }} aria-current="page"{{ end }}>Care</a></li>
+        <li class="nav-item{{ if or (eq .Section "posts") (eq $p "/blog/") (hasPrefix $p "/blog/") }} active{{ end }}"><a class="nav-link{{ if or (eq .Section "posts") (eq $p "/blog/") (hasPrefix $p "/blog/") }} active{{ end }}" href="{{ "/blog/" | relURL }}"{{ if or (eq .Section "posts") (eq $p "/blog/") (hasPrefix $p "/blog/") }} aria-current="page"{{ end }}>Journal</a></li>
+        <li class="nav-item nav-search-item">
+          <form class="nav-search" action="{{ "/search/" | relURL }}" method="get" role="search">
+            <label class="sr-only" for="nav-search">Search The Bag Vault</label>
+            <input type="search" id="nav-search" name="q" placeholder="Search" autocomplete="off">
+            <button type="submit" aria-label="Search">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+            </button>
+          </form>
         </li>
-        <li class="nav-item nav-item--theme">
-          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.5M12 19v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2.5 12H5M19 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8"></path></svg>
-            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        <li class="nav-item nav-theme-item">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+            <svg class="icon icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
           </button>
         </li>
       </ul>

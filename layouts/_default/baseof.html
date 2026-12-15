@@ -1,4 +1,4 @@
-{{- $styles := resources.Get "scss/main.scss" | toCSS (dict "targetPath" "assets/main.css" "outputStyle" "compressed") -}}
+{{- /* CSS is served from static/assets/main.css (prebuilt for parity). Keep SCSS sources in assets/scss/. */ -}}
 <!DOCTYPE html>
 <html lang="{{ site.Language.Lang | default "en" }}">
 {{ partial "head.html" . }}

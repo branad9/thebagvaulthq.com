@@ -1,4 +1,5 @@
 {{ define "main" }}
+<!-- Post header -->
 <header class="masthead masthead-post">
   <div class="overlay"></div>
   <div class="container">
@@ -25,30 +26,22 @@
 <div class="container">
   <div class="row">
     <div class="col-lg-8 col-md-10 mx-auto">
-
-      <article class="post-content">
+      <article class="post-body">
         {{ .Content }}
       </article>
 
-      <p class="post-disclosure">
-        Some links on this page may be affiliate links. <a href="{{ "/disclosure/" | relURL }}">Read the disclosure</a>.
-      </p>
+      <hr>
 
-      <div class="post-nav">
+      <div class="clearfix">
         {{ with .PrevInSection }}
-        <a class="post-nav__link post-nav__link--prev" href="{{ .RelPermalink }}">
-          <span class="post-nav__label">&larr; Previous</span>
-          <span class="post-nav__title">{{ .Title }}</span>
-        </a>
+        <a class="btn btn-primary float-left" href="{{ .RelPermalink }}" title="{{ .Title }}">&larr; Previous<span class="d-none d-md-inline"> guide</span></a>
         {{ end }}
         {{ with .NextInSection }}
-        <a class="post-nav__link post-nav__link--next" href="{{ .RelPermalink }}">
-          <span class="post-nav__label">Next &rarr;</span>
-          <span class="post-nav__title">{{ .Title }}</span>
-        </a>
+        <a class="btn btn-primary float-right" href="{{ .RelPermalink }}" title="{{ .Title }}">Next<span class="d-none d-md-inline"> guide</span> &rarr;</a>
         {{ end }}
       </div>
 
+      <p class="post-disclosure">Some links in this article may be affiliate links. See the <a href="{{ "/disclosure/" | relURL }}">affiliate disclosure</a>.</p>
     </div>
   </div>
 </div>
