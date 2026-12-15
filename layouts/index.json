@@ -1,0 +1,26 @@
+{{- $items := slice -}}
+{{- range site.RegularPages -}}
+  {{- if not (or (eq .RelPermalink "/404.html") (eq .RelPermalink "/thanks/") (eq .RelPermalink "/search/") (in .RelPermalink "/blog/page/")) -}}
+    {{- $kind := "Page" -}}
+    {{- if eq .Section "posts" -}}{{- $kind = "Post" -}}{{- end -}}
+    {{- $desc := .Description | default (.Summary | plainify) | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 240 -}}
+    {{- $content := .Plain | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 1200 -}}
+    {{- $items = $items | append (dict "title" .Title "url" .RelPermalink "kind" $kind "description" $desc "content" $content) -}}
+  {{- end -}}
+{{- end -}}
+{{- range site.Pages -}}
+  {{- if and (eq .Kind "page") (ne .Section "posts") (not (or (eq .RelPermalink "/404.html") (eq .RelPermalink "/thanks/") (eq .RelPermalink "/search/"))) -}}
+    {{- $desc := .Description | default (.Summary | plainify) | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 240 -}}
+    {{- $content := .Plain | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 1200 -}}
+    {{- $items = $items | append (dict "title" .Title "url" .RelPermalink "kind" "Page" "description" $desc "content" $content) -}}
+  {{- end -}}
+{{- end -}}
+{{- $uniq := slice -}}
+{{- $seen := dict -}}
+{{- range $items -}}
+  {{- if not (index $seen .url) -}}
+    {{- $seen = merge $seen (dict .url true) -}}
+    {{- $uniq = $uniq | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $uniq | jsonify -}}

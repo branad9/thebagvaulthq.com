@@ -1,0 +1,51 @@
+{{ define "main" }}
+<header class="masthead masthead-page">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-md-11 mx-auto">
+        <div class="masthead__row">
+          <div class="page-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+            <h1>{{ .Title }}</h1>
+            {{ with .Description }}<p class="subheading">{{ . }}</p>{{ end }}
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      {{ .Content }}
+
+      {{- $p := .Paginate .Pages -}}
+      {{- if gt (len $p.Pages) 0 -}}
+      <div class="post-list">
+        {{- range $p.Pages -}}
+        <article class="post-preview">
+          <a href="{{ .RelPermalink }}">
+            <h2 class="post-title">{{ .Title }}</h2>
+            {{- with .Params.subtitle -}}
+            <h3 class="post-subtitle">{{ . }}</h3>
+            {{- else -}}
+            <h3 class="post-subtitle">{{ .Summary | plainify | truncate 140 }}</h3>
+            {{- end -}}
+          </a>
+          <p class="post-meta">
+            By {{ .Params.author | default site.Params.author.name }}
+            on {{ .Date.Format "January 2, 2006" }}
+            &middot; {{ partial "read_time.html" . }}
+          </p>
+        </article>
+        {{- end -}}
+      </div>
+      {{ partial "pagination.html" (dict "paginator" $p "current" $p.PageNumber) }}
+      {{- end -}}
+    </div>
+  </div>
+</div>
+{{ end }}

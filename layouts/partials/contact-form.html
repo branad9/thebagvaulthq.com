@@ -1,0 +1,9 @@
+<div class="flex items-start gap-3">
+  <form target="_blank" method="post" novalidate action="{{ site.Params.lead_endpoint }}" class="contact-form">
+    <input type="hidden" name="entry.1795361941" value="{{ .Permalink }}" />
+    <p class="text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+      <a href="{{ "/privacy/" | relURL }}" class="font-semibold text-brand-700 hover:underline dark:text-brand-300">Privacy Policy</a>
+    </p>
+    <button type="submit" class="btn btn-primary">Open Form</button>
+  </form>
+</div>

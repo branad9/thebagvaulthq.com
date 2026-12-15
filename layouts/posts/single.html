@@ -1,0 +1,55 @@
+{{ define "main" }}
+<header class="masthead masthead-post">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-md-10 mx-auto">
+        <div class="masthead__row">
+          <div class="post-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>Journal</span>
+            <h1>{{ .Title }}</h1>
+            {{ with .Params.subtitle }}<p class="subheading">{{ . }}</p>{{ end }}
+            <span class="meta">
+              By {{ .Params.author | default site.Params.author.name }}
+              on {{ .Date.Format "January 2, 2006" }}
+              &middot; {{ partial "read_time.html" . }}
+            </span>
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+
+      <article class="post-content">
+        {{ .Content }}
+      </article>
+
+      <p class="post-disclosure">
+        Some links on this page may be affiliate links. <a href="{{ "/disclosure/" | relURL }}">Read the disclosure</a>.
+      </p>
+
+      <div class="post-nav">
+        {{ with .PrevInSection }}
+        <a class="post-nav__link post-nav__link--prev" href="{{ .RelPermalink }}">
+          <span class="post-nav__label">&larr; Previous</span>
+          <span class="post-nav__title">{{ .Title }}</span>
+        </a>
+        {{ end }}
+        {{ with .NextInSection }}
+        <a class="post-nav__link post-nav__link--next" href="{{ .RelPermalink }}">
+          <span class="post-nav__label">Next &rarr;</span>
+          <span class="post-nav__title">{{ .Title }}</span>
+        </a>
+        {{ end }}
+      </div>
+
+    </div>
+  </div>
+</div>
+{{ end }}

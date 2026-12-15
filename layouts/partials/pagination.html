@@ -1,0 +1,23 @@
+{{- $p := .paginator -}}
+{{- $current := .current -}}
+{{- if gt $p.TotalPages 1 -}}
+<nav class="pagination" aria-label="Journal pages">
+  {{- if $p.HasPrev -}}
+  <a class="pagination__prev" rel="prev" href="{{ $p.Prev.URL }}">Prev</a>
+  {{- else -}}
+  <span class="pagination__prev pagination__disabled" aria-disabled="true">Prev</span>
+  {{- end -}}
+
+  <div class="pagination__pages">
+    {{- range $p.Pagers -}}
+      {{- partial "pagination-page.html" (dict "page" . "current" $current) -}}
+    {{- end -}}
+  </div>
+
+  {{- if $p.HasNext -}}
+  <a class="pagination__next" rel="next" href="{{ $p.Next.URL }}">Next</a>
+  {{- else -}}
+  <span class="pagination__next pagination__disabled" aria-disabled="true">Next</span>
+  {{- end -}}
+</nav>
+{{- end -}}

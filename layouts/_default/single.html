@@ -1,0 +1,28 @@
+﻿{{ define "main" }}
+{{- $heroStyle := .Params.header_style -}}
+<header class="masthead masthead-page{{ with $heroStyle }} masthead-{{ . }}{{ end }}">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-md-11 mx-auto">
+        <div class="masthead__row">
+          <div class="page-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+            <h1>{{ .Title }}</h1>
+            {{ with .Description }}<p class="subheading">{{ . }}</p>{{ end }}
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      {{ .Content }}
+    </div>
+  </div>
+</div>
+{{ end }}

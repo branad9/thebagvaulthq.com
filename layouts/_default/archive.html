@@ -1,0 +1,46 @@
+{{ define "main" }}
+<header class="masthead masthead-page">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-md-11 mx-auto">
+        <div class="masthead__row">
+          <div class="page-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+            <h1>{{ .Title }}</h1>
+            {{ with .Description }}<p class="subheading">{{ . }}</p>{{ end }}
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      <p class="topic-intro">The complete index of everything published here, newest first. If you prefer a shorter feed, the <a href="{{ "/blog/" | relURL }}">Journal</a> shows five recent entries at a time; this page holds the full list.</p>
+
+      {{- $posts := where site.RegularPages "Section" "posts" -}}
+      {{- range $posts.GroupByDate "2006" }}
+      <section class="archive-year">
+        <h2 class="archive-year__title">{{ .Key }}</h2>
+        <ul class="archive-list">
+          {{- range .Pages }}
+          <li>
+            <span class="archive-list__date">{{ .Date.Format "Jan 2" }}</span>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            {{- $sub := .Description | default .Params.subtitle -}}
+            {{- with $sub }}<span class="archive-list__sub">{{ . | plainify | truncate 120 }}</span>{{ end }}
+          </li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+
+      <p class="archive-footer">Looking for a particular page rather than a post? Use the <a href="{{ "/sitemap/" | relURL }}">HTML sitemap</a> or the <a href="{{ "/search/" | relURL }}">search page</a>.</p>
+    </div>
+  </div>
+</div>
+{{ end }}

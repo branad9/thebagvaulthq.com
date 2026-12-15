@@ -1,0 +1,6 @@
+{{- $words := .WordCount -}}
+{{- $minutes := 1 -}}
+{{- if ge $words 360 -}}
+  {{- $minutes = div $words 180 -}}
+{{- end -}}
+{{ $minutes }} min read

@@ -1,0 +1,18 @@
+{{- $all := where site.RegularPages "Section" "posts" -}}
+{{- $slugs := slice "handbag-guides" "care-maintenance" "pre-owned-resale" -}}
+{{- $names := slice "Handbag Guides" "Care and Maintenance" "Pre-Owned and Resale" -}}
+{{- range $i, $slug := $slugs -}}
+  {{- $posts := where $all "Params.categories" "intersect" (slice $slug) -}}
+  {{- if gt (len $posts) 0 -}}
+### {{ index $names $i }}
+
+<ul>
+{{- range first 5 $posts }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>: {{ .Description }}</li>
+{{- end }}
+</ul>
+{{- if gt (len $posts) 5 -}}
+<p><em>{{ sub (len $posts) 5 }} more in this topic. <a href="/blog/">Browse all posts</a>.</em></p>
+{{- end -}}
+  {{- end -}}
+{{- end -}}

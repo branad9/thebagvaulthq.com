@@ -1,0 +1,7 @@
+{{- $page := .page -}}
+{{- $current := .current -}}
+{{- if eq $page.PageNumber $current -}}
+<span class="pagination__page is-current" aria-current="page">{{ $page.PageNumber }}</span>
+{{- else -}}
+<a class="pagination__page" href="{{ $page.URL }}">{{ $page.PageNumber }}</a>
+{{- end -}}

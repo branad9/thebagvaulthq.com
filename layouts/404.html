@@ -1,0 +1,34 @@
+{{ define "main" }}
+<header class="masthead masthead-page">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-md-11 mx-auto">
+        <div class="masthead__row">
+          <div class="page-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+            <h1>Page not found</h1>
+            <p class="subheading">That page does not exist. Here are some useful places to start.</p>
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      <p class="topic-intro">The page you were looking for has moved or never existed. No harm done - the useful parts of the site are easy to find.</p>
+      <ul>
+        <li><a href="{{ "/" | relURL }}">Home</a> - start here.</li>
+        <li><a href="{{ "/guides/" | relURL }}">Handbag Guides</a> - choosing leather, construction and size.</li>
+        <li><a href="{{ "/pre-owned/" | relURL }}">Pre-Owned &amp; Resale</a> - inspection, paperwork and red flags.</li>
+        <li><a href="{{ "/care/" | relURL }}">Care &amp; Maintenance</a> - storage and cleaning habits.</li>
+        <li><a href="{{ "/blog/" | relURL }}">Blog</a> - every guide in one place.</li>
+        <li><a href="{{ "/contact/" | relURL }}">Contact</a> - report a broken link or ask a question.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+{{ end }}

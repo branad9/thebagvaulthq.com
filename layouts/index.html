@@ -1,0 +1,93 @@
+{{ define "main" }}
+<header class="masthead masthead-home">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-md-11 mx-auto">
+        <div class="masthead__row">
+          <div class="site-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>Independent Editorial</span>
+            <p class="masthead__brand">{{ site.Params.short_title | default site.Title }}</p>
+            <h1>{{ site.Params.slogan | default "Your guide to smarter luxury bag buying." }}</h1>
+            <span class="subheading">{{ site.Params.description }}</span>
+            <div class="masthead__actions">
+              <a class="btn btn-primary" href="{{ "/start-here/" | relURL }}">Start Here</a>
+              <a class="btn btn-ghost" href="{{ "/blog/" | relURL }}">Read the Journal</a>
+            </div>
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+
+      <div class="home-intro">
+        {{ .Content }}
+      </div>
+
+      <section class="topic-grid" aria-label="Main topics">
+        <a class="topic-card" href="{{ "/guides/" | relURL }}">
+          <span class="topic-card__eyebrow">Choose well</span>
+          <p class="topic-card__title">Handbag Guides</p>
+          <p class="topic-card__desc">Leather, construction, size and colour, explained before you commit.</p>
+          <span class="topic-card__arrow">Explore <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a class="topic-card" href="{{ "/pre-owned/" | relURL }}">
+          <span class="topic-card__eyebrow">Buy with care</span>
+          <p class="topic-card__title">Pre-Owned &amp; Resale</p>
+          <p class="topic-card__desc">How to read a listing, check condition and avoid a costly mistake.</p>
+          <span class="topic-card__arrow">Explore <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a class="topic-card" href="{{ "/care/" | relURL }}">
+          <span class="topic-card__eyebrow">Keep it longer</span>
+          <p class="topic-card__title">Care &amp; Maintenance</p>
+          <p class="topic-card__desc">Simple storage and cleaning habits that protect the bag you own.</p>
+          <span class="topic-card__arrow">Explore <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </section>
+
+      <section class="latest-posts" aria-label="Latest guides">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__rule"></span>The Journal</span>
+            <h2>Latest guides</h2>
+          </div>
+          <a class="section-head__link" href="{{ "/blog/" | relURL }}">All entries</a>
+        </div>
+
+        {{- $posts := first 3 (where site.RegularPages "Section" "posts") -}}
+        <div class="post-list">
+          {{- range $posts -}}
+          <article class="post-preview">
+            <a href="{{ .RelPermalink }}">
+              <h3 class="post-title">{{ .Title }}</h3>
+              {{- with .Params.subtitle -}}
+              <p class="post-subtitle">{{ . }}</p>
+              {{- else -}}
+              <p class="post-subtitle">{{ .Summary | plainify | truncate 140 }}</p>
+              {{- end -}}
+            </a>
+            <p class="post-meta">
+              By {{ .Params.author | default site.Params.author.name }}
+              on {{ .Date.Format "January 2, 2006" }}
+              &middot; {{ partial "read_time.html" . }}
+            </p>
+          </article>
+          {{- end -}}
+        </div>
+      </section>
+
+      <div class="editorial-note">
+        <span class="eyebrow"><span class="eyebrow__rule"></span>A note on trust</span>
+        <p><strong>The Bag Vault is independent.</strong> Some guides include affiliate links, which means a small commission may be earned if you buy through them, at no extra cost to you. Recommendations are based on research, not on who pays. <a href="{{ "/disclosure/" | relURL }}">Read the full disclosure</a>.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+{{ end }}

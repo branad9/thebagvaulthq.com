@@ -1,0 +1,62 @@
+﻿baseURL = "https://thebagvaulthq.com/"
+defaultContentLanguage = "en"
+title = "The Bag Vault | Designer Handbag Guides & Reviews"
+buildFuture = false
+uglyURLs = false
+disableKinds = ["taxonomy", "term"]
+
+[pagination]
+  pagerSize = 5
+  path = "page"
+
+[permalinks.page]
+  posts = "/blog/:slug/"
+
+[permalinks.section]
+  posts = "/blog/"
+
+[params]
+  short_title = "The Bag Vault"
+  description = "Honest designer handbag guides, buying checklists and resale tips. Learn how to choose, care for and buy luxury bags with confidence."
+  slogan = "Your guide to smarter luxury bag buying."
+  keywords = "designer handbag guide, luxury handbag buying guide, pre-owned designer bags, how to spot a quality handbag, handbag care, designer bag reviews, luxury bag resale"
+  lead_endpoint = "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY842G5fYnlvJljyTKQDX_ANl1DhVQ/formResponse"
+  logo = "/assets/img/og-default.png"
+
+  [params.author]
+    name = "Arvind Sharma"
+    bio = "Arvind Sharma is a Mumbai-based writer and software developer who researches before every purchase. On The Bag Vault he turns that habit into clear, practical guides on choosing, caring for and buying designer handbags, new and pre-owned."
+    location = "Mumbai, India"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "ROBOTS", "LLMS"]
+  section = ["HTML", "RSS"]
+  page = ["HTML"]
+
+[outputFormats.RSS]
+  mediaType = "application/rss+xml"
+  baseName = "feed"
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "search"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.ROBOTS]
+  mediaType = "text/plain"
+  baseName = "robots"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[sitemap]
+  filename = "sitemap.xml"

@@ -1,0 +1,69 @@
+{{ define "main" }}
+<header class="masthead masthead-page">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-md-11 mx-auto">
+        <div class="masthead__row">
+          <div class="page-heading">
+            <span class="eyebrow"><span class="eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+            <h1>{{ .Title }}</h1>
+            {{ with .Description }}<p class="subheading">{{ . }}</p>{{ end }}
+          </div>
+          {{ partial "hero-seal.html" . }}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      <p class="topic-intro">A plain-text index of the whole site. Use it when you want to reach a page directly rather than browse the Journal. Search engines can use the <a href="{{ "/sitemap.xml" | relURL }}">XML sitemap</a> instead.</p>
+
+      <section class="sitemap-section">
+        <h2>Start here</h2>
+        <ul class="sitemap-list">
+          <li><a href="{{ "/start-here/" | relURL }}">Start here</a></li>
+          <li><a href="{{ "/guides/" | relURL }}">Handbag Guides</a></li>
+          <li><a href="{{ "/pre-owned/" | relURL }}">Pre-Owned &amp; Resale</a></li>
+          <li><a href="{{ "/care/" | relURL }}">Care &amp; Maintenance</a></li>
+        </ul>
+      </section>
+
+      <section class="sitemap-section">
+        <h2>Journal</h2>
+        <ul class="sitemap-list">
+          <li><a href="{{ "/blog/" | relURL }}">Journal - latest guides</a></li>
+          {{- range (where site.RegularPages "Section" "posts") }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{- end }}
+          <li><a href="{{ "/archive/" | relURL }}">Full archive by year</a></li>
+        </ul>
+      </section>
+
+      <section class="sitemap-section">
+        <h2>The Vault</h2>
+        <ul class="sitemap-list">
+          <li><a href="{{ "/" | relURL }}">Home</a></li>
+          <li><a href="{{ "/about/" | relURL }}">About The Bag Vault</a></li>
+          <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+          <li><a href="{{ "/search/" | relURL }}">Search</a></li>
+          <li><a href="{{ "/feed.xml" | relURL }}">RSS feed</a></li>
+          <li><a href="{{ "/llms.txt" | relURL }}">llms.txt</a></li>
+        </ul>
+      </section>
+
+      <section class="sitemap-section">
+        <h2>Information</h2>
+        <ul class="sitemap-list">
+          <li><a href="{{ "/disclosure/" | relURL }}">Affiliate disclosure</a></li>
+          <li><a href="{{ "/privacy/" | relURL }}">Privacy policy</a></li>
+          <li><a href="{{ "/terms/" | relURL }}">Terms of use</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+{{ end }}
