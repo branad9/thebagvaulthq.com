@@ -55,3 +55,9 @@ Migration completed and Hugo builds cleanly. Jekyll source/templates were remove
 - Root Jekyll pages/templates: index.html, about.md, contact.md, disclosure.md, privacy.md, start-here.md, terms.md, 404.html, llms.txt, robots.txt, search.json
 - Section Jekyll folders: blog/, care/, guides/, pre-owned/, search/, sitemap/, thanks/, archive/
 - Generated/cache: _site/, .jekyll-cache/, .sass-cache/
+
+## Workflow fix (2026-12-15)
+- GitHub Actions build failed with: `toml: invalid character at start of key: ?` when parsing `hugo.toml`.
+- Cause: UTF-8 BOM on `hugo.toml` (and also found/fixed BOM on `layouts/partials/head.html`, `layouts/shortcodes/contact-form.html`, `layouts/_default/single.html`).
+- Fix: removed BOM from those files; ensured `.github/workflows/hugo.yml` has no BOM.
+- Also bumped workflow `HUGO_VERSION` from `0.128.0` to `0.172.0` to match the Hugo version used for this migration.
