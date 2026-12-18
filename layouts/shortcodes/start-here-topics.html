@@ -4,7 +4,7 @@
 {{- range $i, $slug := $slugs -}}
   {{- $posts := where $all "Params.categories" "intersect" (slice $slug) -}}
   {{- if gt (len $posts) 0 -}}
-### {{ index $names $i }}
+<h3>{{ index $names $i }}</h3>
 
 <ul>
 {{- range first 5 $posts }}
