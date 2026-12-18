@@ -20,6 +20,8 @@ You do not need to read everything. Pick the stage you are at and start there.
 
 ## A short checklist before you buy
 
+<div class="checklist">
+
 - I know what I carry every day and where I will use the bag
 - I have checked the real measurements, not just the size label
 - I have inspected the leather, stitching, edges, hardware and lining
@@ -27,7 +29,7 @@ You do not need to read everything. Pick the stage you are at and start there.
 - I have read the sellerâ€™s written return and authentication policy
 - I know how I will store and care for the bag
 
-
+</div>
 
 ## How this site works
 
