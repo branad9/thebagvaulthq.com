@@ -10597,8 +10597,15 @@ header.masthead h1 em {
   gap: 6px;
   margin: 2.8rem 0 1.2rem;
 }
+.pagination__pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
 .pagination a,
-.pagination > span {
+.pagination span {
   display: inline-flex;
   align-items: center;
   justify-content: center;
