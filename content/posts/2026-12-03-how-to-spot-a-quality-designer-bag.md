@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-03
 categories: [handbag-guides]
 tags: [buying guide, quality checks, designer handbags]
+image: "/assets/img/og/how-to-spot-a-quality-designer-bag.png"
 ---
-
 A designer bag can cost as much as a month’s rent, and the price tag tells you very little about how well the bag was made. Brand names, dust bags and glossy photos are easy to judge. Construction is harder, and it is the part that decides whether the bag still looks good in five years.
 
 This guide gives you seven checks you can run in a shop, on a video call with a seller, or with a handful of close-up photos. They apply to new and pre-owned bags alike.

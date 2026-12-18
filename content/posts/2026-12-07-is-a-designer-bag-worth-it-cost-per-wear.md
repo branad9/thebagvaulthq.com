@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-07
 categories: [handbag-guides]
 tags: [cost per wear, value, buying guide, designer handbags]
+image: "/assets/img/og/is-a-designer-bag-worth-it-cost-per-wear.png"
 ---
-
 “Is it worth it?” is the question behind almost every designer bag purchase, and the sticker price alone cannot answer it. A bag that costs a lot but is carried every day for ten years can be better value than a cheaper one that sits in a cupboard after a month.
 
 A simple way to think about it is **cost per wear**. This guide shows how to work it out, what to include and where the method falls short.

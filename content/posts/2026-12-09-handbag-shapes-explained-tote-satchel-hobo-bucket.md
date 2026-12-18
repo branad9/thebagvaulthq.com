@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-09
 categories: [handbag-guides]
 tags: [handbag shapes, bag styles, glossary, buying guide]
+image: "/assets/img/og/handbag-shapes-explained-tote-satchel-hobo-bucket.png"
 ---
-
 Handbag names can feel like a foreign language. A hobo, a satchel, a bucket and a baguette all sound like they could be anything. Yet each name describes a recognisable shape with its own strengths and drawbacks. Once you know the vocabulary, shopping becomes much easier, and you can describe the bag you want.
 
 Here are the most common shapes, in plain English, with what each is good for.

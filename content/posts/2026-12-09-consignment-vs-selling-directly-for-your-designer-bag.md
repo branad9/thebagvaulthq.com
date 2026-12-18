@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-09
 categories: [pre-owned-resale]
 tags: [consignment, selling handbags, resale, fees, trade-in]
+image: "/assets/img/og/consignment-vs-selling-directly-for-your-designer-bag.png"
 ---
-
 When you decide to sell a designer bag, the first question is not the price. It is the route. You can hand the bag to a consignment shop or platform and let them do the work, sell it yourself to a buyer, trade it in with a brand or retailer or take it to auction. Each route trades money, time and risk differently.
 
 This guide compares the main options so you can choose the one that suits you. It is general advice, since fees and rules vary by country and business and change over time, so always read the current terms.

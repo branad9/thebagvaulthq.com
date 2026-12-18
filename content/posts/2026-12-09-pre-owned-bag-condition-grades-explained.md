@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-09
 categories: [pre-owned-resale]
 tags: [condition grades, pre-owned bags, resale, buying guide]
+image: "/assets/img/og/pre-owned-bag-condition-grades-explained.png"
 ---
-
 When you shop for a pre-owned bag, almost every listing includes a condition grade: “excellent”, “very good”, “good” or something similar. The words sound precise, but they are not. There is no universal standard, and the same word can mean very different things from one seller to the next. A bag described as “excellent” by one seller might be called “good” by another.
 
 This guide explains what the common grades usually mean, why they vary and how to judge condition yourself.

@@ -1,5 +1,17 @@
-{{- $desc := .Description | default site.Params.description -}}
+﻿{{- $desc := .Description | default site.Params.description -}}
 {{- $author := site.Params.author.name -}}
+{{- $og := site.Params.logo | absURL -}}
+{{- with .Params.image -}}
+  {{- $og = . | absURL -}}
+{{- else -}}
+  {{- if .IsPage -}}
+    {{- $slug := path.Base .RelPermalink -}}
+    {{- $candidate := printf "assets/img/og/%s.png" $slug -}}
+    {{- if fileExists (printf "static/%s" $candidate) -}}
+      {{- $og = $candidate | absURL -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -22,11 +34,11 @@
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-  <meta property="og:image" content="{{ site.Params.logo | absURL }}">
+  <meta property="og:image" content="{{ $og }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
   <meta name="twitter:description" content="{{ $desc }}">
-  <meta name="twitter:image" content="{{ site.Params.logo | absURL }}">
+  <meta name="twitter:image" content="{{ $og }}">
   {{ if and .IsPage .Date }}<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
   {{ with .Params.keywords }}<meta name="keywords" content="{{ . }}">{{ else }}{{ with site.Params.keywords }}<meta name="keywords" content="{{ . }}">{{ end }}{{ end }}
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,5 +48,3 @@
   <link rel="stylesheet" href="{{ "assets/main.css" | relURL }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ "feed.xml" | absURL }}">
 </head>
-
-

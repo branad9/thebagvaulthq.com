@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-10
 categories: [handbag-guides]
 tags: [bag charms, scarves, accessories, personalising bags]
+image: "/assets/img/og/bag-charms-and-scarves-how-to-personalise-a-handbag-safely.png"
 ---
-
 A handbag can look quite different with a small change: a silk scarf tied to a handle, a charm clipped to a ring, a new strap in a different colour. Accessories are a pleasant way to refresh a bag you already own, and to make it feel personal. But the wrong accessory, or the wrong way of attaching it, can scratch the leather, stress the hardware or leave a mark that is hard to remove.
 
 This guide shows how to personalise a bag with care.

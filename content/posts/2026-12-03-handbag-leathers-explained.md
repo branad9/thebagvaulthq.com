@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-03
 categories: [handbag-guides]
 tags: [leather types, materials, buying guide]
+image: "/assets/img/og/handbag-leathers-explained.png"
 ---
-
 Product pages for handbags are full of leather terms: full-grain, top-grain, genuine, pebbled, saffiano-style, lambskin. Some describe the hide, some describe the finish and some are just marketing. Knowing the difference helps you judge what a bag will feel like, how it will wear and how much care it needs.
 
 This guide breaks the vocabulary into three parts: the **grade** of the leather, the **finish** applied to it and the **texture** you see and feel.

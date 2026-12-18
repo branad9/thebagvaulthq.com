@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-10
 categories: [pre-owned-resale]
 tags: [authentication, pre-owned bags, certificates, counterfeits]
+image: "/assets/img/og/handbag-authentication-services-explained-what-they-can-and-cannot-promise.png"
 ---
-
 Counterfeit handbags are a serious problem in the pre-owned market, and many buyers want reassurance that a bag is genuine. Authentication services exist to provide it. They can be very useful, but they are often misunderstood. A certificate is not a guarantee, and not every service is equally reliable.
 
 This guide explains how authentication works, what to expect from it and how to use it sensibly. The Bag Vault does not authenticate bags, and nothing here is a method for doing so yourself. It is a guide to understanding the services that do.

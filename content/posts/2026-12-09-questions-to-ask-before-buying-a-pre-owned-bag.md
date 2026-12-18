@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-09
 categories: [pre-owned-resale]
 tags: [pre-owned bags, seller questions, buying checklist, resale]
+image: "/assets/img/og/questions-to-ask-before-buying-a-pre-owned-bag.png"
 ---
-
 Buying a pre-owned bag is a conversation as much as a purchase. A good seller will answer questions openly, and a poor one will dodge them. The answers you get tell you a great deal about the bag and about whether to trust the seller.
 
 Here are twenty questions to ask, grouped by topic, so you can copy them into a message before you commit. Not every question suits every seller, particularly large platforms with fixed processes, but if you cannot find an answer in the listing or the policy, ask.

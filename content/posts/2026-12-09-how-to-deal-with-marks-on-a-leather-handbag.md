@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-09
 categories: [care-maintenance]
 tags: [handbag stains, leather cleaning, dye transfer, scuffs, first aid]
+image: "/assets/img/og/how-to-deal-with-marks-on-a-leather-handbag.png"
 ---
-
 Every bag gets marked eventually: a splash of rain, a scuff on a corner, a smear of ink, a patch of dye from new jeans. How you react in the first few minutes matters a great deal. The wrong response, such as rubbing hard or reaching for a household cleaner, can turn a small mark into permanent damage.
 
 This guide is a cautious first-aid approach. It is general advice, because leathers and finishes vary widely, so always check the brand’s care instructions and test on a hidden spot. When in doubt, stop and ask a professional.

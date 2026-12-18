@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-03
 categories: [care-maintenance]
 tags: [handbag care, leather care, storage]
+image: "/assets/img/og/how-to-care-for-a-leather-handbag.png"
 ---
-
 A good leather handbag does not need complicated treatment. Most of the damage we see on well-made bags comes from a few avoidable habits: poor storage, harsh cleaners and leaving small problems until they become big ones.
 
 This guide covers the basics of looking after a leather bag. It is general advice. Leathers and finishes vary a lot, so always check the brand’s own care instructions first, and test any product on a hidden spot before you use it more widely.

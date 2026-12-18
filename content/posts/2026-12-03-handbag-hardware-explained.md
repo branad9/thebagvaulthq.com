@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-03
 categories: [handbag-guides]
 tags: [handbag hardware, zips, clasps, plating, quality checks]
+image: "/assets/img/og/handbag-hardware-explained.png"
 ---
-
 When people judge a handbag, they look at the leather and the shape. Hardware, meaning the metal and moving parts, gets less attention, yet it is often what fails first. A strap ring that bends, a zip that jams or plating that flakes can turn an expensive bag into a frustrating one.
 
 This guide explains the common types of hardware, what they are made of, how to judge their quality and how to look after them.

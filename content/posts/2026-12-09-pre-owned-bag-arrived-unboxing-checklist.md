@@ -6,8 +6,8 @@ author: Arvind Sharma
 date: 2026-12-09
 categories: [pre-owned-resale]
 tags: [unboxing, inspection, returns, pre-owned bags]
+image: "/assets/img/og/pre-owned-bag-arrived-unboxing-checklist.png"
 ---
-
 The parcel arrives, and the excitement begins. But the first hour with a pre-owned bag is also the most important. Return windows are often short, and what you notice now, and how well you record it, can decide whether you can get a refund if something is wrong.
 
 This guide gives you a calm, step-by-step routine for the moment your bag arrives. It applies to any pre-owned purchase, from a resale platform to a private seller.
