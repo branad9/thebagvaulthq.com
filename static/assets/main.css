@@ -10822,11 +10822,67 @@ header.masthead h1 em {
 .post-body ul,
 .post-body ol {
   margin: 20px 0;
-  padding-left: 24px;
+  padding: 0;
+  list-style: none;
   line-height: 1.75;
 }
-.post-body li {
-  margin-bottom: 8px;
+.post-body ul > li,
+.post-body ol > li {
+  position: relative;
+  margin-bottom: 10px;
+  padding-left: 1.45rem;
+}
+.post-body ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.82em;
+  width: 0.42rem;
+  height: 0.42rem;
+  border: 1px solid #b9975f;
+  background: transparent;
+  transform: rotate(45deg);
+}
+.post-body ol {
+  counter-reset: bv-ol;
+}
+.post-body ol > li {
+  counter-increment: bv-ol;
+  padding-left: 2rem;
+}
+.post-body ol > li::before {
+  content: counter(bv-ol, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.08em;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #a98352;
+}
+/* Checklist component keeps its own markers */
+.post-body .checklist ul,
+.post-body .checklist ol {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+.post-body .checklist ul > li,
+.post-body .checklist ol > li {
+  padding: 0.8rem 0 0.8rem 2.4rem;
+  margin-bottom: 0;
+}
+.post-body .checklist ul > li::before,
+.post-body .checklist ol > li::before {
+  content: counter(bv-check, decimal-leading-zero);
+  left: 0;
+  top: 0.85rem;
+  width: auto;
+  height: auto;
+  border: 0;
+  transform: none;
+  background: none;
 }
 .post-body table {
   width: 100%;
@@ -12041,3 +12097,10 @@ footer.site-footer .copyright {
 }
 
 /*# sourceMappingURL=main.css.map */
+
+html[data-theme=dark] .post-body ul > li::before {
+  border-color: #E8D3A1;
+}
+html[data-theme=dark] .post-body ol > li::before {
+  color: #E8D3A1;
+}
