@@ -114,6 +114,7 @@ You can also combine routes. For example, you could try a direct sale at a fair 
 
 ## A selling-route checklist
 
+<div class="checklist">
 - I know the likely sale price from comparable sold bags
 - I have compared commissions, fees and what I would receive
 - I have read the terms in writing, including insurance and what happens if it does not sell
@@ -121,6 +122,7 @@ You can also combine routes. For example, you could try a direct sale at a fair 
 - I have prepared and photographed the bag honestly
 - I know how and when I will be paid
 - I have kept copies of all agreements and photos
+</div>
 
 ## Final thoughts
 

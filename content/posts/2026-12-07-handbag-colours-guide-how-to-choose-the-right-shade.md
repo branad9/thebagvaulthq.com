@@ -79,12 +79,14 @@ Ask for clear photos in natural light, and see our [pre-owned buying guide](/pre
 
 ## A colour-choice checklist
 
+<div class="checklist">
 - I have looked at the main colours in my wardrobe
 - I have chosen a shade that works with at least three or four outfits
 - I have thought about wear, dye transfer and fading
 - I have checked the colour in daylight or with several photos
 - The hardware tone suits what I usually wear
 - I have read the return policy in case the colour looks different
+</div>
 
 ## Final thoughts
 

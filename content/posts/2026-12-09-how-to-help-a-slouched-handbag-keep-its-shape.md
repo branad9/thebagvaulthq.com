@@ -95,6 +95,7 @@ Our [handbag guides](/guides/) explain how to check quality. If you buy pre-owne
 
 ## A shape-care checklist
 
+<div class="checklist">
 - I stuff my bags lightly before storing them
 - I keep them in dust bags, in a cool, dry place
 - I do not overload them or hang heavy bags by the handles
@@ -102,6 +103,7 @@ Our [handbag guides](/guides/) explain how to check quality. If you buy pre-owne
 - I use gentle, slow methods if I try to reshape a bag
 - I avoid heat, steam and hard stuffing
 - I take valuable or badly distorted bags to a professional
+</div>
 
 ## Final thoughts
 

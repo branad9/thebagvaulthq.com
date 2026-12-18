@@ -99,6 +99,7 @@ Our [care and maintenance guides](/care/) explain other routines, and our [repai
 
 ## A wet-weather checklist
 
+<div class="checklist">
 - I chose a bag that suits wet weather, or I left my best bag at home
 - I carried a rain cover and kept valuables in zipped pouches
 - I blotted a wet bag, emptied it and let it dry naturally
@@ -106,6 +107,7 @@ Our [care and maintenance guides](/care/) explain other routines, and our [repai
 - I store bags in cotton dust bags, in a ventilated place, with moisture absorbers
 - I check stored bags every few weeks
 - I take mould or serious damage to a professional
+</div>
 
 ## Final thoughts
 

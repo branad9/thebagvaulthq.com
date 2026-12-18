@@ -58,6 +58,7 @@ Our [handbag guide](/guides/) explains leather types and common problems. If you
 
 ## A quick care checklist
 
+<div class="checklist">
 - I know what type of leather my bag is made from
 - I store it stuffed, in a cotton dust bag, in a cool and dry place
 - I wipe it with a dry cloth and blot spills straight away
@@ -65,6 +66,7 @@ Our [handbag guide](/guides/) explains leather types and common problems. If you
 - I do not dry it with heat
 - I avoid overfilling it and keep it away from dark dyes and liquids
 - I take small repairs to a professional early
+</div>
 
 
 ## Final thoughts

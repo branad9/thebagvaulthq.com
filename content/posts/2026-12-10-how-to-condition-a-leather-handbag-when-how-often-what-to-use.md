@@ -105,6 +105,7 @@ Our [care and maintenance guides](/care/) cover these routines, and our [guide t
 
 ## A conditioning checklist
 
+<div class="checklist">
 - I know what type of leather my bag is made from
 - I have checked the brand’s care advice
 - The leather actually feels dry
@@ -112,6 +113,7 @@ Our [care and maintenance guides](/care/) cover these routines, and our [guide t
 - I tested it on a hidden area and waited 24 hours
 - I cleaned the bag first and used a very small amount
 - I buffed off the excess and did not overdo it
+</div>
 
 ## Final thoughts
 

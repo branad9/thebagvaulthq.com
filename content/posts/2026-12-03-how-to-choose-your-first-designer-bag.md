@@ -73,12 +73,14 @@ Whatever you choose, inspect the leather, stitching, edges, hardware, lining and
 
 ## A first-bag checklist
 
+<div class="checklist">
 - I know what I carry every day and where I will use the bag
 - I have chosen a shape that suits my routine
 - I have checked the actual measurements and the strap or handle drop
 - The colour works with most of my wardrobe
 - I have a budget that includes care and possible repairs
 - I have checked the quality and read the seller’s return policy
+</div>
 
 
 ## Final thoughts

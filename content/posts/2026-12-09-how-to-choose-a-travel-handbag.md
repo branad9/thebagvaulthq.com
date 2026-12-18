@@ -104,6 +104,7 @@ Our [handbag guides](/guides/) explain these checks. If you buy pre-owned, our [
 
 ## A travel-bag checklist
 
+<div class="checklist">
 - The bag closes securely, preferably with a zip
 - It has a safe pocket for my passport and valuables
 - It is the right size for my essentials, without room to overpack
@@ -111,6 +112,7 @@ Our [handbag guides](/guides/) explain these checks. If you buy pre-owned, our [
 - The material suits the weather and the kind of trip
 - The bag works with the outfits I plan to pack
 - I have tested it loaded before I travel
+</div>
 
 ## Final thoughts
 

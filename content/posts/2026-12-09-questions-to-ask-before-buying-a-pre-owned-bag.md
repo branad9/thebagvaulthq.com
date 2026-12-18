@@ -85,6 +85,7 @@ Our [pre-owned buying guide](/pre-owned/) explains how new and pre-owned bags co
 
 ## A pre-owned questions checklist
 
+<div class="checklist">
 - I have asked about condition and requested close-up photos
 - I know whether the bag has been repaired, restored or re-dyed
 - I know what is included in the sale
@@ -92,6 +93,7 @@ Our [pre-owned buying guide](/pre-owned/) explains how new and pre-owned bags co
 - I have read the return policy in writing
 - I am paying by a protected method
 - I know how the bag will be shipped and insured
+</div>
 
 ## Final thoughts
 

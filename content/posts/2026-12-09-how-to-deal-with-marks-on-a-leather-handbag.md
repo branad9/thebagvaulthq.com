@@ -97,12 +97,14 @@ Our [care and maintenance guides](/care/) explain more about storage and routine
 
 ## A first-aid checklist
 
+<div class="checklist">
 - I acted quickly and gently
 - I blotted, not rubbed
 - I tested any product on a hidden area
 - I avoided household cleaners and heat
 - I stopped when the mark did not respond
 - I took valuable or delicate bags to a professional
+</div>
 
 ## Final thoughts
 

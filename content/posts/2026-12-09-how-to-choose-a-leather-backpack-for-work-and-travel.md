@@ -101,6 +101,7 @@ Our [care and maintenance guides](/care/) cover more. If you buy pre-owned, see 
 
 ## A leather-backpack checklist
 
+<div class="checklist">
 - I have measured my laptop and compared it with the interior
 - I have checked the empty weight of the bag
 - The straps are padded, adjustable and firmly attached
@@ -108,6 +109,7 @@ Our [care and maintenance guides](/care/) cover more. If you buy pre-owned, see 
 - The closure and pockets suit my routine and security needs
 - The leather and finish suit daily wear
 - I have checked the stitching, zips and hardware
+</div>
 
 ## Final thoughts
 

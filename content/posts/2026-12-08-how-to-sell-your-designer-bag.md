@@ -105,6 +105,7 @@ Depending on where you live, there may be rules about reporting income or sales.
 
 ## A selling checklist
 
+<div class="checklist">
 - I have decided I want to sell, and I know the likely price
 - I have gathered the bag’s box, papers, dust bag and records
 - I have cleaned the bag gently
@@ -113,6 +114,7 @@ Depending on where you live, there may be rules about reporting income or sales.
 - I have compared sold prices and accounted for fees
 - I have chosen a sales route and read its terms
 - I will use protected payment and insured shipping
+</div>
 
 ## Final thoughts
 

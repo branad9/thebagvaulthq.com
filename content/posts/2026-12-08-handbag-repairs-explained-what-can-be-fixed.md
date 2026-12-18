@@ -92,12 +92,14 @@ When buying a pre-owned bag, ask whether it has been repaired, restored or re-dy
 
 ## A repair checklist
 
+<div class="checklist">
 - I know exactly what is wrong with the bag
 - I have decided whether it is a DIY job or one for a professional
 - I have seen examples of the repairer’s work
 - I have a written quote with the work, materials and timeline
 - I have compared the cost to the bag’s value to me
 - I have kept the receipt and a record of the repair
+</div>
 
 ## Final thoughts
 

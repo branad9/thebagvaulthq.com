@@ -90,6 +90,7 @@ An authentication report can give buyers confidence, and may help your bag sell.
 
 ## An authentication checklist
 
+<div class="checklist">
 - I understand that authentication is an expert opinion, not a guarantee
 - I know who authenticates the bag and how
 - I have read the terms, including what happens if it fails
@@ -97,6 +98,7 @@ An authentication report can give buyers confidence, and may help your bag sell.
 - I have tried to verify the report with its issuer
 - I am paying by a protected method
 - I have also checked condition, price and the seller
+</div>
 
 ## Final thoughts
 

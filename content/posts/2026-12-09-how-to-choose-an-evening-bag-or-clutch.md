@@ -112,12 +112,14 @@ Stuff it lightly, store it in a dust bag and keep delicate fabrics away from sun
 
 ## An evening-bag checklist
 
+<div class="checklist">
 - My phone and essentials fit comfortably inside
 - The closure is secure and easy to use
 - The strap or chain is the right length and not too heavy
 - The material suits how often I will use it
 - It works with the outfits I have in mind
 - I have checked the stitching, hardware and lining
+</div>
 
 ## Final thoughts
 

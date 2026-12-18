@@ -107,12 +107,14 @@ A torn seam or a small tear can often be repaired. A badly damaged or stained li
 
 ## A lining checklist
 
+<div class="checklist">
 - The lining sits flat and is neatly stitched
 - The pockets are well made and the zips work smoothly
 - There are no stains, tears, odours or visible glue
 - The material suits how I will use the bag
 - I know how to clean and protect it
 - For pre-owned, I have seen clear photos of the whole interior
+</div>
 
 ## Final thoughts
 

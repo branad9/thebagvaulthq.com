@@ -110,6 +110,7 @@ Our [care and maintenance guides](/care/) explain more.
 
 ## A tote checklist
 
+<div class="checklist">
 - I have measured my laptop and daily items against the interior
 - The bag has a firm base and enough structure
 - The closure suits how and where I will carry it
@@ -117,6 +118,7 @@ Our [care and maintenance guides](/care/) explain more.
 - I know the weight of the empty bag
 - The leather and colour suit daily wear
 - I have checked the stitching, hardware and lining
+</div>
 
 ## Final thoughts
 

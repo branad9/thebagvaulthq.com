@@ -100,6 +100,7 @@ The best bag size depends on what you carry. A small bag suits the core essentia
 
 ## A handbag essentials checklist
 
+<div class="checklist">
 - Phone, wallet, keys and identification
 - Tissues and a personal item such as lip balm
 - Charger or power bank, if I need it
@@ -107,6 +108,7 @@ The best bag size depends on what you carry. A small bag suits the core essentia
 - Small pouches for organising
 - Nothing I do not need today
 - A weight I can carry comfortably
+</div>
 
 ## Final thoughts
 

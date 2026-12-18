@@ -63,6 +63,7 @@ A seller who answers questions clearly and puts the return terms in writing is a
 
 ## The seven-point checklist
 
+<div class="checklist">
 - The leather feels supple, with natural grain and no dry or cracked patches
 - Stitching is even, straight and reinforced at stress points
 - Edges are smooth, with no cracking or bubbling
@@ -70,6 +71,7 @@ A seller who answers questions clearly and puts the return terms in writing is a
 - The lining is clean, neat and securely attached
 - The bag stands or slouches evenly, and the handles are symmetrical
 - I have read the seller’s written return and authentication policy
+</div>
 
 
 ## Final thoughts
