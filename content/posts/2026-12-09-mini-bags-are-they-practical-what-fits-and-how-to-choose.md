@@ -93,12 +93,14 @@ Our [care and maintenance guides](/care/) cover more.
 ## A mini-bag checklist
 
 <div class="checklist">
-- My phone, cards and keys fit comfortably
-- I have checked the interior dimensions, not just the size name
-- I will carry the bag often enough to justify the price
-- The closure holds firmly
-- The strap or chain feels secure
-- I have checked the stitching, hardware and lining
+<ul>
+<li>My phone, cards and keys fit comfortably</li>
+<li>I have checked the interior dimensions, not just the size name</li>
+<li>I will carry the bag often enough to justify the price</li>
+<li>The closure holds firmly</li>
+<li>The strap or chain feels secure</li>
+<li>I have checked the stitching, hardware and lining</li>
+</ul>
 </div>
 
 ## Final thoughts

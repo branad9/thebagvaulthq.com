@@ -150,11 +150,13 @@ If you are buying pre-owned, our [pre-owned buying guide](/pre-owned/) lists wha
 ## A shape checklist
 
 <div class="checklist">
-- I know how I want to carry the bag
-- I have chosen a shape that suits my daily load
-- I have checked the real measurements, not just the name
-- The opening is secure enough for how I will use it
-- I have checked the quality of the leather, stitching and hardware
+<ul>
+<li>I know how I want to carry the bag</li>
+<li>I have chosen a shape that suits my daily load</li>
+<li>I have checked the real measurements, not just the name</li>
+<li>The opening is secure enough for how I will use it</li>
+<li>I have checked the quality of the leather, stitching and hardware</li>
+</ul>
 </div>
 
 ## Final thoughts

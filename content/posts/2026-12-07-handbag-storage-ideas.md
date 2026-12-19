@@ -84,13 +84,15 @@ Giving each bag a rest between uses lets it recover its shape. It also spreads t
 ## A storage checklist
 
 <div class="checklist">
-- I emptied and wiped the bag before storing it
-- I stuffed it lightly with acid-free tissue or a clean cloth
-- I stored it in a cotton dust bag, not plastic
-- It sits in a cool, dry place away from direct sunlight
-- It has space around it and is not crushed by other bags
-- The strap and chain are tucked away and protected
-- I check stored bags every few weeks for damp or mould
+<ul>
+<li>I emptied and wiped the bag before storing it</li>
+<li>I stuffed it lightly with acid-free tissue or a clean cloth</li>
+<li>I stored it in a cotton dust bag, not plastic</li>
+<li>It sits in a cool, dry place away from direct sunlight</li>
+<li>It has space around it and is not crushed by other bags</li>
+<li>The strap and chain are tucked away and protected</li>
+<li>I check stored bags every few weeks for damp or mould</li>
+</ul>
 </div>
 
 ## Final thoughts

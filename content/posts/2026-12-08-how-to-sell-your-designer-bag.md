@@ -106,14 +106,16 @@ Depending on where you live, there may be rules about reporting income or sales.
 ## A selling checklist
 
 <div class="checklist">
-- I have decided I want to sell, and I know the likely price
-- I have gathered the bag’s box, papers, dust bag and records
-- I have cleaned the bag gently
-- I have taken clear photos, including every flaw
-- My description is honest and includes measurements
-- I have compared sold prices and accounted for fees
-- I have chosen a sales route and read its terms
-- I will use protected payment and insured shipping
+<ul>
+<li>I have decided I want to sell, and I know the likely price</li>
+<li>I have gathered the bag’s box, papers, dust bag and records</li>
+<li>I have cleaned the bag gently</li>
+<li>I have taken clear photos, including every flaw</li>
+<li>My description is honest and includes measurements</li>
+<li>I have compared sold prices and accounted for fees</li>
+<li>I have chosen a sales route and read its terms</li>
+<li>I will use protected payment and insured shipping</li>
+</ul>
 </div>
 
 ## Final thoughts

@@ -115,13 +115,15 @@ You can also combine routes. For example, you could try a direct sale at a fair 
 ## A selling-route checklist
 
 <div class="checklist">
-- I know the likely sale price from comparable sold bags
-- I have compared commissions, fees and what I would receive
-- I have read the terms in writing, including insurance and what happens if it does not sell
-- I understand how authentication is handled
-- I have prepared and photographed the bag honestly
-- I know how and when I will be paid
-- I have kept copies of all agreements and photos
+<ul>
+<li>I know the likely sale price from comparable sold bags</li>
+<li>I have compared commissions, fees and what I would receive</li>
+<li>I have read the terms in writing, including insurance and what happens if it does not sell</li>
+<li>I understand how authentication is handled</li>
+<li>I have prepared and photographed the bag honestly</li>
+<li>I know how and when I will be paid</li>
+<li>I have kept copies of all agreements and photos</li>
+</ul>
 </div>
 
 ## Final thoughts

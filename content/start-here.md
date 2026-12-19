@@ -21,14 +21,14 @@ You do not need to read everything. Pick the stage you are at and start there.
 ## A short checklist before you buy
 
 <div class="checklist">
-
-- I know what I carry every day and where I will use the bag
-- I have checked the real measurements, not just the size label
-- I have inspected the leather, stitching, edges, hardware and lining
-- I have decided whether to buy new or pre-owned
-- I have read the sellerâ€™s written return and authentication policy
-- I know how I will store and care for the bag
-
+<ul>
+<li>I know what I carry every day and where I will use the bag</li>
+<li>I have checked the real measurements, not just the size label</li>
+<li>I have inspected the leather, stitching, edges, hardware and lining</li>
+<li>I have decided whether to buy new or pre-owned</li>
+<li>I have read the sellerâ€™s written return and authentication policy</li>
+<li>I know how I will store and care for the bag</li>
+</ul>
 </div>
 
 ## How this site works

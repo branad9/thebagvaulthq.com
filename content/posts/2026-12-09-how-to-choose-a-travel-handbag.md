@@ -105,13 +105,15 @@ Our [handbag guides](/guides/) explain these checks. If you buy pre-owned, our [
 ## A travel-bag checklist
 
 <div class="checklist">
-- The bag closes securely, preferably with a zip
-- It has a safe pocket for my passport and valuables
-- It is the right size for my essentials, without room to overpack
-- The strap is comfortable and adjustable
-- The material suits the weather and the kind of trip
-- The bag works with the outfits I plan to pack
-- I have tested it loaded before I travel
+<ul>
+<li>The bag closes securely, preferably with a zip</li>
+<li>It has a safe pocket for my passport and valuables</li>
+<li>It is the right size for my essentials, without room to overpack</li>
+<li>The strap is comfortable and adjustable</li>
+<li>The material suits the weather and the kind of trip</li>
+<li>The bag works with the outfits I plan to pack</li>
+<li>I have tested it loaded before I travel</li>
+</ul>
 </div>
 
 ## Final thoughts

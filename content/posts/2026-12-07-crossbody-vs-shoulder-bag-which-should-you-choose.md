@@ -88,12 +88,14 @@ If you are buying pre-owned, see our [pre-owned buying guide](/pre-owned/).
 ## A carrying checklist
 
 <div class="checklist">
-- I know what I carry every day and how heavy it is
-- I have chosen a style that suits how I move through the day
-- The strap length works with and without a coat
-- The strap attachments are secure
-- The bag closes securely for travel or crowds
-- I have checked the weight of the empty bag
+<ul>
+<li>I know what I carry every day and how heavy it is</li>
+<li>I have chosen a style that suits how I move through the day</li>
+<li>The strap length works with and without a coat</li>
+<li>The strap attachments are secure</li>
+<li>The bag closes securely for travel or crowds</li>
+<li>I have checked the weight of the empty bag</li>
+</ul>
 </div>
 
 ## Final thoughts

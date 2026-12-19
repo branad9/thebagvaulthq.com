@@ -102,12 +102,14 @@ Accessories can leave marks that are not obvious in photographs. When buying, as
 ## An accessory checklist
 
 <div class="checklist">
-- The accessory is light and has smooth edges
-- I have attached it to existing hardware, not directly to the leather
-- The dye is stable, and will not transfer to the bag
-- I have a soft buffer between hard items and the leather
-- I check under the accessory regularly
-- I remove it when I store the bag
+<ul>
+<li>The accessory is light and has smooth edges</li>
+<li>I have attached it to existing hardware, not directly to the leather</li>
+<li>The dye is stable, and will not transfer to the bag</li>
+<li>I have a soft buffer between hard items and the leather</li>
+<li>I check under the accessory regularly</li>
+<li>I remove it when I store the bag</li>
+</ul>
 </div>
 
 ## Final thoughts

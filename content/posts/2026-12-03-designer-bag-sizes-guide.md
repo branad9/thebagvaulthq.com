@@ -67,12 +67,14 @@ Our [pre-owned buying guide](/pre-owned/) covers what else to ask, and our [hand
 ## Sizing checklist
 
 <div class="checklist">
-- I have ignored the size name and read the width, height and depth
-- I have checked the handle drop and strap length against how I want to carry it
-- I know the weight of the empty bag
-- I have tested the dimensions against my phone, wallet and daily items
-- I have checked whether a laptop or tablet fits inside, not just the outer width
-- For pre-owned, I have asked for measurements with a ruler photo
+<ul>
+<li>I have ignored the size name and read the width, height and depth</li>
+<li>I have checked the handle drop and strap length against how I want to carry it</li>
+<li>I know the weight of the empty bag</li>
+<li>I have tested the dimensions against my phone, wallet and daily items</li>
+<li>I have checked whether a laptop or tablet fits inside, not just the outer width</li>
+<li>For pre-owned, I have asked for measurements with a ruler photo</li>
+</ul>
 </div>
 
 

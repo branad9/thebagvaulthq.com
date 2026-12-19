@@ -111,13 +111,15 @@ Our [care and maintenance guides](/care/) explain more.
 ## A tote checklist
 
 <div class="checklist">
-- I have measured my laptop and daily items against the interior
-- The bag has a firm base and enough structure
-- The closure suits how and where I will carry it
-- The handles are comfortable and well attached
-- I know the weight of the empty bag
-- The leather and colour suit daily wear
-- I have checked the stitching, hardware and lining
+<ul>
+<li>I have measured my laptop and daily items against the interior</li>
+<li>The bag has a firm base and enough structure</li>
+<li>The closure suits how and where I will carry it</li>
+<li>The handles are comfortable and well attached</li>
+<li>I know the weight of the empty bag</li>
+<li>The leather and colour suit daily wear</li>
+<li>I have checked the stitching, hardware and lining</li>
+</ul>
 </div>
 
 ## Final thoughts

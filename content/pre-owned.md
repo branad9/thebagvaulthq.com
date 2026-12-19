@@ -71,15 +71,15 @@ Do not treat a handbag as an investment. Treat resale value as a nice bonus if i
 
 ## A short pre-owned checklist
 
-<div class="checklist" markdown="1">
-
-- I have compared the asking price with several recent sales.
-- I have close-up photos of corners, handles, hardware and interior.
-- I know whether the bag has been repaired or altered.
-- I have the serial or date code in writing.
-- I understand the return policy and who pays return shipping.
-- I am paying through a method with buyer protection.
-
+<div class="checklist">
+<ul>
+<li>I have compared the asking price with several recent sales.</li>
+<li>I have close-up photos of corners, handles, hardware and interior.</li>
+<li>I know whether the bag has been repaired or altered.</li>
+<li>I have the serial or date code in writing.</li>
+<li>I understand the return policy and who pays return shipping.</li>
+<li>I am paying through a method with buyer protection.</li>
+</ul>
 </div>
 
 The Bag Vault does not authenticate bags. For a high-value purchase, consider a paid authentication service or a specialist who can inspect the item in person.

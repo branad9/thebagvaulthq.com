@@ -73,13 +73,15 @@ If you remember nothing else, run this routine before you buy:
 ## A mistakes checklist
 
 <div class="checklist">
-- I am buying this bag for how I live, not for one occasion
-- I have checked the real measurements
-- I have inspected the quality, not just the brand
-- I have read the return policy
-- I know who the seller is and how they authenticate bags
-- I have included extra costs in my budget
-- I have given myself time to think
+<ul>
+<li>I am buying this bag for how I live, not for one occasion</li>
+<li>I have checked the real measurements</li>
+<li>I have inspected the quality, not just the brand</li>
+<li>I have read the return policy</li>
+<li>I know who the seller is and how they authenticate bags</li>
+<li>I have included extra costs in my budget</li>
+<li>I have given myself time to think</li>
+</ul>
 </div>
 
 ## Final thoughts

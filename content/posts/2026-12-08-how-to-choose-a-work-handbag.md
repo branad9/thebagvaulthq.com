@@ -107,13 +107,15 @@ A daily bag needs regular care. Wipe it down, avoid overloading it and let it re
 ## A work-bag checklist
 
 <div class="checklist">
-- I have measured my laptop and documents
-- The interior fits my daily items with a little room to spare
-- The bag is structured enough to protect what is inside
-- The strap and handles are comfortable with a full load
-- The closure is secure and easy to use
-- The colour and finish suit my workplace
-- I have checked the stitching, hardware and lining
+<ul>
+<li>I have measured my laptop and documents</li>
+<li>The interior fits my daily items with a little room to spare</li>
+<li>The bag is structured enough to protect what is inside</li>
+<li>The strap and handles are comfortable with a full load</li>
+<li>The closure is secure and easy to use</li>
+<li>The colour and finish suit my workplace</li>
+<li>I have checked the stitching, hardware and lining</li>
+</ul>
 </div>
 
 ## Final thoughts

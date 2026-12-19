@@ -104,13 +104,15 @@ Many of these problems can be avoided before you buy. Read our [pre-owned buying
 ## An unboxing checklist
 
 <div class="checklist">
-- I filmed the unboxing, starting with the sealed parcel
-- The bag matches the listing in brand, style, colour and size
-- Everything promised is included
-- I inspected the leather, edges, stitching, lining and hardware
-- I checked for odours and for any undisclosed repairs
-- I know the return deadline and the policy
-- I have not worn, cleaned or altered it before deciding
+<ul>
+<li>I filmed the unboxing, starting with the sealed parcel</li>
+<li>The bag matches the listing in brand, style, colour and size</li>
+<li>Everything promised is included</li>
+<li>I inspected the leather, edges, stitching, lining and hardware</li>
+<li>I checked for odours and for any undisclosed repairs</li>
+<li>I know the return deadline and the policy</li>
+<li>I have not worn, cleaned or altered it before deciding</li>
+</ul>
 </div>
 
 ## Final thoughts

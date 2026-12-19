@@ -86,13 +86,15 @@ Our [pre-owned buying guide](/pre-owned/) explains how new and pre-owned bags co
 ## A pre-owned questions checklist
 
 <div class="checklist">
-- I have asked about condition and requested close-up photos
-- I know whether the bag has been repaired, restored or re-dyed
-- I know what is included in the sale
-- I understand how authenticity is checked and what happens if it fails
-- I have read the return policy in writing
-- I am paying by a protected method
-- I know how the bag will be shipped and insured
+<ul>
+<li>I have asked about condition and requested close-up photos</li>
+<li>I know whether the bag has been repaired, restored or re-dyed</li>
+<li>I know what is included in the sale</li>
+<li>I understand how authenticity is checked and what happens if it fails</li>
+<li>I have read the return policy in writing</li>
+<li>I am paying by a protected method</li>
+<li>I know how the bag will be shipped and insured</li>
+</ul>
 </div>
 
 ## Final thoughts

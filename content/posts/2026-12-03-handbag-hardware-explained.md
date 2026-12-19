@@ -84,12 +84,14 @@ Also ask whether any hardware has been replaced. Our [pre-owned buying guide](/p
 ## A hardware checklist
 
 <div class="checklist">
-- Zips glide smoothly along their full length
-- Closures engage firmly and hold the bag shut
-- Rings and anchors are secure and do not rattle
-- The plating is even, without bubbling or flaking
-- Metal edges are smooth, and feet are firmly attached
-- I know which hardware, if any, has been replaced or repaired
+<ul>
+<li>Zips glide smoothly along their full length</li>
+<li>Closures engage firmly and hold the bag shut</li>
+<li>Rings and anchors are secure and do not rattle</li>
+<li>The plating is even, without bubbling or flaking</li>
+<li>Metal edges are smooth, and feet are firmly attached</li>
+<li>I know which hardware, if any, has been replaced or repaired</li>
+</ul>
 </div>
 
 

@@ -96,12 +96,14 @@ If most of the answers are yes, the bag is likely to be good value, whatever the
 ## A cost-per-wear checklist
 
 <div class="checklist">
-- I have estimated how often I will honestly use the bag
-- I have included care, repairs and shipping in the cost
-- I have treated resale value as uncertain
-- I have compared at least two bags using the same method
-- The bag suits my wardrobe and my daily load
-- The upfront price fits my budget
+<ul>
+<li>I have estimated how often I will honestly use the bag</li>
+<li>I have included care, repairs and shipping in the cost</li>
+<li>I have treated resale value as uncertain</li>
+<li>I have compared at least two bags using the same method</li>
+<li>The bag suits my wardrobe and my daily load</li>
+<li>The upfront price fits my budget</li>
+</ul>
 </div>
 
 ## Final thoughts

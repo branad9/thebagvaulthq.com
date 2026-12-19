@@ -102,13 +102,15 @@ Our [care and maintenance guides](/care/) cover more. If you buy pre-owned, see 
 ## A leather-backpack checklist
 
 <div class="checklist">
-- I have measured my laptop and compared it with the interior
-- I have checked the empty weight of the bag
-- The straps are padded, adjustable and firmly attached
-- The bag has a firm base and a padded laptop compartment
-- The closure and pockets suit my routine and security needs
-- The leather and finish suit daily wear
-- I have checked the stitching, zips and hardware
+<ul>
+<li>I have measured my laptop and compared it with the interior</li>
+<li>I have checked the empty weight of the bag</li>
+<li>The straps are padded, adjustable and firmly attached</li>
+<li>The bag has a firm base and a padded laptop compartment</li>
+<li>The closure and pockets suit my routine and security needs</li>
+<li>The leather and finish suit daily wear</li>
+<li>I have checked the stitching, zips and hardware</li>
+</ul>
 </div>
 
 ## Final thoughts
